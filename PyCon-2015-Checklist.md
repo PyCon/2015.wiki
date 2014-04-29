@@ -457,6 +457,7 @@
 ### Food
 
 - [ ] Publish menu online this year, so that people know what they can eat etc
+- [ ] Ask the convention center to label the food so that people know what they can eat etc
 - [ ] Menu: Language Summit, Morning Break
 - [ ] Menu: Language Summit, Lunch
 - [ ] Menu: Language Summit, Afternoon Break
