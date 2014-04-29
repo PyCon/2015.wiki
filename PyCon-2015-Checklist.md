@@ -1,6 +1,6 @@
 ### PyCon Reset
 
-- [ ] Create a new PyCon repo (wiki, etc)
+- [x] Create a new PyCon repo (wiki, etc)
 - [ ] Review the survey results
 - [ ]
 - [ ]
