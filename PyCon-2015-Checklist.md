@@ -8,29 +8,49 @@
 
 ### Budget
 
+- [] Brainstorm fun ideas
 - [] Create budget
 - [] Review budget with the PSF board
 - [] 
 - []
 - []
 
+### Blog
+
+- []
+- []
+- []
+- []
+- []
+- []
+- []
+- []
+- []
+- []
+- []
+- []
+
+
 ### Sponsors
 
 - [] Review & update sponsorship prospectus
 - [] Call for launch day sponsors 
-- []
+- [] Create sponsors manual
+- [] Collect the sponsor assets for the print program
+- [] Encourage sponsors to add their job postings to the site
+- [] 
 - []
 - []
 
 ### Website
 
-- [] Make past PyCon site statis
+- [] Make past PyCon site static
 - [] Branding & design pass
 - [] Stand up new PyCon site
 - [] Compile a wish-list of website improvements
 - [] Determine who will be making these improvements
 - [] Replace all references to 2014 with 2015
-- [] Review all content to make it current
+- [] Review all content to make sure it's current
 - []
 - []
 - []
@@ -56,6 +76,9 @@
 - [] Assign someone to be "responsible" for each keynote (as in keynote happiness)
 - [] Select a keynote master of ceremonies
 - [] Thank the keynotes
+- [] 
+- []
+- []
 
 ### Call for Proposals
 
@@ -71,7 +94,12 @@
 - [] Update the financial workflow in the app
 - [] Update the financial aid page with current info
 - [] Draft & send the accept/decline emails
-- [] Save those emails in this repo for future reference 
+- [] Save those emails in this repo for future reference
+- [] Get money from the bank
+- [] On-site grant administration
+- [] Put money back in the bank
+- [] 
+- [] 
 - [] 
 
 ### Registration
@@ -81,33 +109,44 @@
 - [] Determine this year's conference prices
 - [] Update the registration pages with prices etc
 - [] Make sure the registration system supports unicode characters
+- [] Make the registration page "look" better
+- []
+- []
+- []
+- []
 
 ### Talks
 
+- [] Reset the pycon-pc@python.org mailing list
 - []
 - []
 - []
-- []
-- []
+- [] Talk review & selection
 - [] Draft & send the accept/decline emails
-- [] Save those emails in this repo for future reference 
+- [] Save those emails in this repo for future reference
+- [] Determine the talk schedule
+- [] Publish the talk schedule
+- [] Email all speakers
 
 ### Tutorials
 
-- []
-- []
-- []
-- []
-- []
+- [] Call for proposals
+- [] Review proposals
+- [] Determine tutorial stipend amount
+- [] Communicate the stipend amount in the accept emails 
 - [] Draft & send the accept/decline emails
 - [] Save those emails in this repo for future reference 
+- []
+- []
+- []
+- []
 
 ### Sponsor Workshops
 
-- []
-- []
-- []
-- []
+- [] Only one day this year (the Thursday)
+- [] Update sponsors workshop page on the site
+- [] Create registration for the sponsor workshops
+- [] 
 - []
 
 ### Poster Sessions
@@ -130,7 +169,7 @@
 
 ### Open Spaces
 
-- []
+- [] On-site selection only
 - []
 - []
 - []
@@ -141,12 +180,24 @@
 - []
 - []
 - []
-- []
+- [] Encourage projects to have a list of easy tickets ready and publish them beforehand
 - []
 
 ### Young Coders
 
-- []
+- [] Determine who will teach the Friday class
+- [] Determine who will teach the Saturday class
+- [] Update the Young Coders page on the site
+- [] Setup registration for Young Coders
+- [] Publicize Young Coders
+- [] Order the necessary tech 
+- [] Setup and teardown volunteers
+- [] Content needs to be sent to the printer
+- [] Contact sponsors about books for the kids
+- [] Contact all students before the event
+- [] Save that email in this repo for future reference
+- [] Consent forms need to be printed
+- [] Save that consent form in this repo for future reference
 - []
 - []
 - []
@@ -264,17 +315,15 @@
 - []
 - []
 
-### Registration
-
-- []
-- []
-- []
-- []
-- []
-
 ### Childcare
 
-- []
+- [] Determine childcare budget
+- [] Determine who will be providing childcare
+- [] Determine the cost per child per day
+- [] Update the childcare page on the site
+- [] Create registration for childcare 
+- [] Email people registered for childcare just before PyCon
+- [] Save that email in this repo for future reference
 - []
 - []
 - []
@@ -304,8 +353,21 @@
 - []
 - []
 
+### Session Chairs & Runners
+
+- []
+- []
+- []
+- []
+- []
+
 ### Opening & Closing Messages
 
+- [] Determine who will give the opening messages
+- [] Determine who will give the closing messages
+- [] Have the survey ready for the closing messages
+- [] Raffles?
+- [] Awards?
 - []
 - []
 - []
@@ -330,6 +392,11 @@
 
 ### A/V
 
+- [] Determine which company will be doing the A/V
+- [] Video splash screen
+- [] PyVideo
+- [] Slides
+- [] Video Editing
 - []
 - []
 - []
@@ -344,9 +411,31 @@
 - []
 - []
 
+### Venue Room Allocation
+
+- [] Storage
+- [] Staff Room
+- [] Green Room
+- [] Plenary
+- [] Talks
+- [] Tutorials
+- [] Sponsor Workshops
+- [] Young Coders
+- [] Language Summit
+- [] Education Summit
+- [] Childcare
+- [] Open Spaces
+- [] Sprints
+- [] Misc Lunches
+- [] PyLadies Lunch
+- [] 
+- [] 
+- [] 
+
+
 ### Signage
 
-- []
+- [] 
 - []
 - []
 - []
@@ -354,23 +443,48 @@
 
 ### T-shirts
 
-- []
-- []
+- [] Determine a printer
+- [] Publish the sizes & t-shirt brand in advance
+- [] Design
+- [] Staff shirts?
+- [] Fun run shirts?
+- [] Order them
 - []
 - []
 - []
 
 ### Lanyard & Badges
 
-- []
-- []
+- [] Badge Design
+- [] Lead retrieval considerations 
 - []
 - []
 - []
 
 ### Print Program
 
+- [] Determine who will be making the print program
+- [] Print program cover design
+- [] Create dropbox folder for content
+- [] Have the print designer create a floor plan
+- [] Email all speakers asking them to make sure their bios and desc are current
+- [] Save that email in this repo for future reference
+- [] Email sponsors multiple times about the print program deadlines
+- [] Save those [generic] emails in this repo for future reference
+- [] Export content from app
+- [] Create a spreadsheet for print program change requests
+- [] Have someone review the print program
+- [] Determine how many print programs to order
+- [] Order them
 - []
+- []
+- []
+- []
+- []
+
+### Printed Schedule Handout
+
+- [] Compile a list of all events (rooms, times)
 - []
 - []
 - []
