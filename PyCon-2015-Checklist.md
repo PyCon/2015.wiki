@@ -5,6 +5,8 @@
 - [ ]
 - [ ]
 - [ ]
+- [ ]
+- [ ]
 
 ### PyCon Staff
 
@@ -12,6 +14,10 @@
 - [ ] Determine PyCon staff roles
 - [ ] Update staff page on the site
 - [ ] Succession planning
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 - [ ]
 
 ### Budget
@@ -42,18 +48,45 @@
 
 ### Blog etc
 
-- [ ] Schedule Tweets
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [ ] Schedule tweets
+- [ ] Email all attendees 1 month before PyCon
+- [ ] Blog call for launch day sponsors
+- [ ] Blog site launch
+- [ ] Blog call for proposals - talks
+- [ ] Blog call for proposals - tutorials
+- [ ] Blog call for proposals - posters
+- [ ] Blog call for proposal reviewers
+- [ ] Blog financial aid application opens
+- [ ] Blog call for proposals reminders
+- [ ] Blog registration opens
+- [ ] Blog childcare
+- [ ] Blog keynote selection
+- [ ] Blog accepted talks, tutorials, and posters
+- [ ] Blog call for proposals - startup row
+- [ ] Blog financial aid reminder
+- [ ] Blog tutorial schedule and registration
+- [ ] Blog talk schedule 
+- [ ] Blog explore montreal registration
+- [ ] Blog 5k fun run registration
+- [ ] Blog pycon dinner registration
+- [ ] Blog young coders registration
+- [ ] Blog accepted startup row participants
+- [ ] Blog passover apology
+- [ ] Blog sold out warning
+- [ ] Blog sold out
+- [ ] Blog education summit
+- [ ] Blog after parties
+- [ ] Blog passports required
+- [ ] Blog about mobile options in Canada
+- [ ] Blog about tutorials, final registration push
+- [ ] Blog about the opening reception
+- [ ] Blog about the open spaces
+- [ ] Blog about onsite lightning talk selection
+- [ ] Blog about the PyLadies auction and lunch
+- [ ] Blog about the PyCon mobile app
+- [ ] Blog about the location of PyCon 2016 & 2017
+- [ ] Blog PyCon re-cap
+- [ ] Blog Thanks!
 
 
 ### Sponsors
