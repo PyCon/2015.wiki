@@ -160,6 +160,7 @@
 - [ ] Determine the financial aid selection criteria 
 - [ ] Update the financial workflow in the app
 - [ ] Update the financial aid page on the site
+- [ ] Review the financial aid applications
 - [ ] Draft & send the accept/decline emails
 - [ ] Save those emails in this repo for future reference
 - [ ] Get money from the bank
