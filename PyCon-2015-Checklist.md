@@ -22,7 +22,15 @@
 - []
 - []
 
-### Site Launch
+### Website
+
+- []
+- []
+- []
+- []
+- []
+
+### Misc Tech
 
 - []
 - []
@@ -278,6 +286,14 @@
 - []
 - []
 
+### Opening & Closing Messages
+
+- []
+- []
+- []
+- []
+- []
+
 ### Staff Room
 
 - []
@@ -318,7 +334,7 @@
 - []
 - []
 
-1.  Print Program
+### Print Program
 
 - []
 - []
@@ -326,7 +342,7 @@
 - []
 - []
 
-1. Mobile App
+### Mobile App
 
 - []
 - []
@@ -334,5 +350,18 @@
 - []
 - []
 
+### Visa Letters
 
+- []
+- []
+- []
+- []
+- []
 
+### Feedback & Thanks
+
+- []
+- []
+- []
+- []
+- []
