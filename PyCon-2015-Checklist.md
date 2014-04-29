@@ -187,11 +187,8 @@
 
 - [ ] Reset the pycon-pc@python.org mailing list
 - [ ] Call for proposals
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ] Talk review & selection
+- [ ] Review proposals
+- [ ] Provide proposal feedback
 - [ ] Draft & send the accept/decline emails
 - [ ] Save those emails in this repo for future reference
 - [ ] Determine the talk schedule
@@ -199,11 +196,14 @@
 - [ ] Email all speakers with A/V requirements
 - [ ]
 - [ ]
+- [ ]
+- [ ]
 
 ### Tutorials
 
 - [ ] Call for proposals
 - [ ] Review proposals
+- [ ] Provide proposal feedback
 - [ ] Determine tutorial stipend amount
 - [ ] Communicate the stipend amount in the accept emails 
 - [ ] Draft & send the accept/decline emails
@@ -228,18 +228,20 @@
 - [ ] Create registration for the sponsor workshops
 - [ ] 
 - [ ]
+- [ ] 
+- [ ]
 
 ### Poster Sessions
 
 - [ ] Call for proposals
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [ ] Review proposals
+- [ ] Provide proposal feedback
 - [ ] Draft & send the accept/decline emails
 - [ ] Save those emails in this repo for future reference 
 - [ ] Email all instructors with the poster dimensions etc
 - [ ] Save that email in this repo for future reference 
+- [ ] 
+- [ ]
 - [ ]
 
 ### Lightning Talks
