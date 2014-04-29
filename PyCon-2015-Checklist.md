@@ -68,7 +68,7 @@
 ### Financial Aid
 
 - [] Reset the pycon-aid@python.org mailing list
-= [] Update the financial workflow in the app
+- [] Update the financial workflow in the app
 - [] Update the financial aid page with current info
 - [] Draft & send the accept/decline emails
 - [] Save those emails in this repo for future reference 
