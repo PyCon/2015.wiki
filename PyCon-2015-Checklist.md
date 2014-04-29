@@ -46,7 +46,7 @@
 - [ ]
 - [ ]
 
-### Blog etc
+### Communications
 
 - [ ] Schedule tweets
 - [ ] Email all attendees 1 month before PyCon
@@ -96,7 +96,7 @@
 - [ ] Create sponsors manual
 - [ ] Collect the sponsor assets for the print program
 - [ ] Encourage sponsors to add their job postings to the site
-- [ ] 
+- [ ] Tweet each sponsor as they sign-up
 - [ ]
 - [ ] 
 - [ ]
