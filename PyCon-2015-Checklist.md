@@ -1,18 +1,18 @@
 ### PyCon Reset
 
-- [] Create a new PyCon repo (wiki, etc)
-- [] Review the survey results
-- []
-- []
-- []
+- [ ] Create a new PyCon repo (wiki, etc)
+- [ ] Review the survey results
+- [ ]
+- [ ]
+- [ ]
 
 ### PyCon Staff
 
-- [] Reset/cull staff mailing list (pycon-staff@python.org)
-- [] Determine PyCon staff roles
-- [] Update staff page on the site
-- [] Succession planning
-- []
+- [ ] Reset/cull staff mailing list (pycon-staff@python.org)
+- [ ] Determine PyCon staff roles
+- [ ] Update staff page on the site
+- [ ] Succession planning
+- [ ]
 
 ### Budget
 
