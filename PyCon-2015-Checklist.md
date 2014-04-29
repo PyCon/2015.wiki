@@ -75,6 +75,7 @@
 - [ ] Blog sold out warning
 - [ ] Blog sold out
 - [ ] Blog education summit
+- [ ] Blog about sponsor workshops
 - [ ] Blog after parties
 - [ ] Blog passports required
 - [ ] Blog about mobile options in Canada
