@@ -16,546 +16,546 @@
 
 ### Budget
 
-- [] Brainstorm fun ideas
-- [] Create budget
-- [] Review budget with the PSF board
-- [] 
-- []
-- []
+- [ ] Brainstorm fun ideas
+- [ ] Create budget
+- [ ] Review budget with the PSF board
+- [ ] 
+- [ ]
+- [ ]
 
 ### Blog etc
 
-- [] Schedule Tweets
-- []
-- []
-- []
-- []
-- []
-- []
-- []
-- []
-- []
-- []
-- []
+- [ ] Schedule Tweets
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 
 ### Sponsors
 
-- [] Review & update sponsorship prospectus
-- [] Call for launch day sponsors 
-- [] Create sponsors manual
-- [] Collect the sponsor assets for the print program
-- [] Encourage sponsors to add their job postings to the site
-- [] 
-- []
-- [] 
-- []
-- [] 
-- []
-- [] Thank the sponsors
+- [ ] Review & update sponsorship prospectus
+- [ ] Call for launch day sponsors 
+- [ ] Create sponsors manual
+- [ ] Collect the sponsor assets for the print program
+- [ ] Encourage sponsors to add their job postings to the site
+- [ ] 
+- [ ]
+- [ ] 
+- [ ]
+- [ ] 
+- [ ]
+- [ ] Thank the sponsors
 
 ### Website
 
-- [] Make past PyCon site static
-- [] Branding & design pass
-- [] Stand up new PyCon site
-- [] Compile a wish-list of website improvements
-- [] Determine who will be making these improvements
-- [] Replace all references to 2014 with 2015
-- [] Review all content to make sure it's current
-- []
-- []
-- []
-- []
+- [ ] Make past PyCon site static
+- [ ] Branding & design pass
+- [ ] Stand up new PyCon site
+- [ ] Compile a wish-list of website improvements
+- [ ] Determine who will be making these improvements
+- [ ] Replace all references to 2014 with 2015
+- [ ] Review all content to make sure it's current
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Misc Tech
 
-- [] Move the PyCon blog off blogger
-- [] Solve the mass email problem (mailgun?)
-- [] Update pycon.org site to be more current
-- []
-- []
+- [ ] Move the PyCon blog off blogger
+- [ ] Solve the mass email problem (mailgun?)
+- [ ] Update pycon.org site to be more current
+- [ ]
+- [ ]
 
 ### Keynote Selection
 
-- [] Ask the community for input
-- [] Have a committee determine the keynotes 
-- [] Reach out to the keynotes
-- [] Collect the keynote bios and headshots
-- [] Update the keynotes page on the site
-- [] Blog/tweet the keynote selections
-- [] Create talk proposals for the keynotes, so that they can be scheduled 
-- [] Assign someone to be "responsible" for each keynote (as in keynote happiness)
-- [] Select a keynote master of ceremonies
-- [] Thank the keynotes
-- [] 
-- []
-- []
+- [ ] Ask the community for input
+- [ ] Have a committee determine the keynotes 
+- [ ] Reach out to the keynotes
+- [ ] Collect the keynote bios and headshots
+- [ ] Update the keynotes page on the site
+- [ ] Blog/tweet the keynote selections
+- [ ] Create talk proposals for the keynotes, so that they can be scheduled 
+- [ ] Assign someone to be "responsible" for each keynote (as in keynote happiness)
+- [ ] Select a keynote master of ceremonies
+- [ ] Thank the keynotes
+- [ ] 
+- [ ]
+- [ ]
 
 ### Call for Proposals
 
-- [] Update the call for proposal pages
-- []
-- []
-- []
-- []
+- [ ] Update the call for proposal pages
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Financial Aid
 
-- [] Reset the pycon-aid@python.org mailing list
-- [] Update the financial workflow in the app
-- [] Update the financial aid page with current info
-- [] Draft & send the accept/decline emails
-- [] Save those emails in this repo for future reference
-- [] Get money from the bank
-- [] On-site grant administration
-- [] Put money back in the bank
-- [] 
-- [] 
-- [] 
+- [ ] Reset the pycon-aid@python.org mailing list
+- [ ] Update the financial workflow in the app
+- [ ] Update the financial aid page with current info
+- [ ] Draft & send the accept/decline emails
+- [ ] Save those emails in this repo for future reference
+- [ ] Get money from the bank
+- [ ] On-site grant administration
+- [ ] Put money back in the bank
+- [ ] 
+- [ ] 
+- [ ] 
 
 ### Registration
 
-- [] Determine which events will use the PyCon registration system
-- [] Determine which events will use something else like Eventbrite
-- [] Determine this year's conference prices
-- [] Update the registration pages with prices etc
-- [] Make sure the registration system supports unicode characters
-- [] Make the registration page "look" better
-- []
-- []
-- []
-- []
+- [ ] Determine which events will use the PyCon registration system
+- [ ] Determine which events will use something else like Eventbrite
+- [ ] Determine this year's conference prices
+- [ ] Update the registration pages with prices etc
+- [ ] Make sure the registration system supports unicode characters
+- [ ] Make the registration page "look" better
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Talks
 
-- [] Reset the pycon-pc@python.org mailing list
-- [] Call for proposals
-- []
-- []
-- []
-- []
-- [] Talk review & selection
-- [] Draft & send the accept/decline emails
-- [] Save those emails in this repo for future reference
-- [] Determine the talk schedule
-- [] Publish the talk schedule
-- [] Email all speakers with A/V requirements
-- []
-- []
+- [ ] Reset the pycon-pc@python.org mailing list
+- [ ] Call for proposals
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ] Talk review & selection
+- [ ] Draft & send the accept/decline emails
+- [ ] Save those emails in this repo for future reference
+- [ ] Determine the talk schedule
+- [ ] Publish the talk schedule
+- [ ] Email all speakers with A/V requirements
+- [ ]
+- [ ]
 
 ### Tutorials
 
-- [] Call for proposals
-- [] Review proposals
-- [] Determine tutorial stipend amount
-- [] Communicate the stipend amount in the accept emails 
-- [] Draft & send the accept/decline emails
-- [] Save those emails in this repo for future reference 
-- [] Email all instructors with A/V requirements
-- [] Save that email in this repo for future reference 
-- []
-- []
-- []
+- [ ] Call for proposals
+- [ ] Review proposals
+- [ ] Determine tutorial stipend amount
+- [ ] Communicate the stipend amount in the accept emails 
+- [ ] Draft & send the accept/decline emails
+- [ ] Save those emails in this repo for future reference 
+- [ ] Email all instructors with A/V requirements
+- [ ] Save that email in this repo for future reference 
+- [ ]
+- [ ]
+- [ ]
 
 ### Sponsor Workshops
 
-- [] Only one day this year (the Thursday)
-- [] Update sponsors workshop page on the site
-- [] Create registration for the sponsor workshops
-- [] 
-- []
+- [ ] Only one day this year (the Thursday)
+- [ ] Update sponsors workshop page on the site
+- [ ] Create registration for the sponsor workshops
+- [ ] 
+- [ ]
 
 ### Poster Sessions
 
-- [] Call for proposals
-- []
-- []
-- []
-- []
-- [] Draft & send the accept/decline emails
-- [] Save those emails in this repo for future reference 
-- [] Email all instructors with the poster dimensions etc
-- [] Save that email in this repo for future reference 
-- []
+- [ ] Call for proposals
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ] Draft & send the accept/decline emails
+- [ ] Save those emails in this repo for future reference 
+- [ ] Email all instructors with the poster dimensions etc
+- [ ] Save that email in this repo for future reference 
+- [ ]
 
 ### Lightning Talks
 
-- [] On-site selection only
-- []
-- []
-- []
-- []
+- [ ] On-site selection only
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Open Spaces
 
-- [] On-site selection only
-- []
-- []
-- []
-- []
+- [ ] On-site selection only
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Sprints
 
-- []
-- []
-- []
-- [] Encourage projects to have a list of easy tickets ready and publish them beforehand
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ] Encourage projects to have a list of easy tickets ready and publish them beforehand
+- [ ]
 
 ### Young Coders
 
-- [] Determine who will teach the Friday class
-- [] Determine who will teach the Saturday class
-- [] Update the Young Coders page on the site
-- [] Setup registration for Young Coders
-- [] Publicize Young Coders
-- [] Order the necessary tech 
-- [] Setup and teardown volunteers
-- [] Content needs to be sent to the printer
-- [] Contact sponsors about books for the kids
-- [] Contact all students before the event
-- [] Save that email in this repo for future reference
-- [] Consent forms need to be printed
-- [] Save that consent form in this repo for future reference
-- []
-- []
-- []
-- []
+- [ ] Determine who will teach the Friday class
+- [ ] Determine who will teach the Saturday class
+- [ ] Update the Young Coders page on the site
+- [ ] Setup registration for Young Coders
+- [ ] Publicize Young Coders
+- [ ] Order the necessary tech 
+- [ ] Setup and teardown volunteers
+- [ ] Content needs to be sent to the printer
+- [ ] Contact sponsors about books for the kids
+- [ ] Contact all students before the event
+- [ ] Save that email in this repo for future reference
+- [ ] Consent forms need to be printed
+- [ ] Save that consent form in this repo for future reference
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Education Summit
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Language Summit
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### 5K Fun Run
 
-- [] Determine a free location for the fun run
-- [] Determine when the fun run will take page
-- [] Determine which charity the fun run money will go to
-- [] Create registration for the fun run
-- [] Determine how bibs and timing will happen
-- [] Water
-- [] T-shirts
-- [] Transfer money to the charity
-- [] Email all participants before the race with logistics
-- [] Save that email in this repo for future reference 
-- [] Email all participants after the race with results
-- [] Save that email in this repo for future reference 
-- []
-- []
-- []
-- []
+- [ ] Determine a free location for the fun run
+- [ ] Determine when the fun run will take page
+- [ ] Determine which charity the fun run money will go to
+- [ ] Create registration for the fun run
+- [ ] Determine how bibs and timing will happen
+- [ ] Water
+- [ ] T-shirts
+- [ ] Transfer money to the charity
+- [ ] Email all participants before the race with logistics
+- [ ] Save that email in this repo for future reference 
+- [ ] Email all participants after the race with results
+- [ ] Save that email in this repo for future reference 
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### PyLadies Auction
 
-- [] Update the PyLadies auction page on the site 
-- [] Encourage sponsors to submit items for the auction
-- [] Create a list of items that are well suited for the auction
-- [] Seed the auction with some fun PSF stuff?
-- [] Create registration for the auction
-- [] Staff the auction
-- [] Determine how payment will work
-- [] Determine how to collect the registration fee (at the door)
-- [] Thank sponsors and auction winners
-- []
-- []
+- [ ] Update the PyLadies auction page on the site 
+- [ ] Encourage sponsors to submit items for the auction
+- [ ] Create a list of items that are well suited for the auction
+- [ ] Seed the auction with some fun PSF stuff?
+- [ ] Create registration for the auction
+- [ ] Staff the auction
+- [ ] Determine how payment will work
+- [ ] Determine how to collect the registration fee (at the door)
+- [ ] Thank sponsors and auction winners
+- [ ]
+- [ ]
 
 ### PyCon Dinners
 
-- [] Determine how many PyCon Dinners we'll have
-- [] Determine the cost of each dinner
-- [] Determine where those dinners will be held
-- [] Determine the dinner themes
-- [] Determine who will host those dinners
-- [] Create registration for the dinners
-- [] Dinner ticket collection
-- []
-- []
-- []
+- [ ] Determine how many PyCon Dinners we'll have
+- [ ] Determine the cost of each dinner
+- [ ] Determine where those dinners will be held
+- [ ] Determine the dinner themes
+- [ ] Determine who will host those dinners
+- [ ] Create registration for the dinners
+- [ ] Dinner ticket collection
+- [ ]
+- [ ]
+- [ ]
 
 ### Explore Montreal
 
-- [] Determine which days Explore Montreal will happen
-- [] Determine the Explore Montreal activities
-- [] Update the Explore Montreal page on the site
-- [] Need a meet here sign near the registration desk 
-- [] Create registration for Explore Montreal 
-- [] Email all participants before PyCon with logistics
-- [] Save that email in this repo for future reference 
-- []
-- []
+- [ ] Determine which days Explore Montreal will happen
+- [ ] Determine the Explore Montreal activities
+- [ ] Update the Explore Montreal page on the site
+- [ ] Need a meet here sign near the registration desk 
+- [ ] Create registration for Explore Montreal 
+- [ ] Email all participants before PyCon with logistics
+- [ ] Save that email in this repo for future reference 
+- [ ]
+- [ ]
 
 ### PyLadies Lunch
 
-- [] Update the PyLadies lunch page on the site
-- [] Create registration for the PyLadies Lunch
-- []
-- []
-- []
+- [ ] Update the PyLadies lunch page on the site
+- [ ] Create registration for the PyLadies Lunch
+- [ ]
+- [ ]
+- [ ]
 
 ### Misc Lunches
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Swag
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Expo Hall
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Job Fair
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Startup Row
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Opening Reception
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### After Parties
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Childcare
 
-- [] Determine childcare budget
-- [] Determine who will be providing childcare
-- [] Determine the cost per child per day
-- [] Update the childcare page on the site
-- [] Create registration for childcare 
-- [] Email people registered for childcare just before PyCon
-- [] Save that email in this repo for future reference
-- []
-- []
-- []
-- []
+- [ ] Determine childcare budget
+- [ ] Determine who will be providing childcare
+- [ ] Determine the cost per child per day
+- [ ] Update the childcare page on the site
+- [ ] Create registration for childcare 
+- [ ] Email people registered for childcare just before PyCon
+- [ ] Save that email in this repo for future reference
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Outreach
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Code of Conduct
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Volunteers
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Session Chairs & Runners
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Opening & Closing Messages
 
-- [] Determine who will give the opening messages
-- [] Determine who will give the closing messages
-- [] Have the survey ready for the closing messages
-- [] Raffles?
-- [] Awards?
-- []
-- []
-- []
-- []
-- []
+- [ ] Determine who will give the opening messages
+- [ ] Determine who will give the closing messages
+- [ ] Have the survey ready for the closing messages
+- [ ] Raffles?
+- [ ] Awards?
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Staff Room
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Green Room
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### A/V
 
-- [] Determine which company will be doing the A/V
-- [] Video splash screen
-- [] PyVideo
-- [] Slides
-- [] Video Editing
-- []
-- []
-- []
-- []
-- []
+- [ ] Determine which company will be doing the A/V
+- [ ] Video splash screen
+- [ ] PyVideo
+- [ ] Slides
+- [ ] Video Editing
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Food
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ] 
 
 ### Venue Room Allocation
 
-- [] Storage
-- [] Staff Room
-- [] Green Room
-- [] Plenary
-- [] Talks
-- [] Tutorials
-- [] Sponsor Workshops
-- [] Young Coders
-- [] Language Summit
-- [] Education Summit
-- [] Childcare
-- [] Open Spaces
-- [] Sprints
-- [] Misc Lunches
-- [] PyLadies Lunch
-- [] 
-- [] 
-- [] 
+- [ ] Storage
+- [ ] Staff Room
+- [ ] Green Room
+- [ ] Plenary
+- [ ] Talks
+- [ ] Tutorials
+- [ ] Sponsor Workshops
+- [ ] Young Coders
+- [ ] Language Summit
+- [ ] Education Summit
+- [ ] Childcare
+- [ ] Open Spaces
+- [ ] Sprints
+- [ ] Misc Lunches
+- [ ] PyLadies Lunch
+- [ ] 
+- [ ] 
+- [ ] 
 
 
 ### Signage
 
-- [] 
-- []
-- []
-- []
-- []
+- [ ] 
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### T-shirts
 
-- [] Determine a printer
-- [] Publish the sizes & t-shirt brand in advance
-- [] Design
-- [] Staff shirts?
-- [] Fun run shirts?
-- [] Order them
-- []
-- []
-- []
+- [ ] Determine a printer
+- [ ] Publish the sizes & t-shirt brand in advance
+- [ ] Design
+- [ ] Staff shirts?
+- [ ] Fun run shirts?
+- [ ] Order them
+- [ ]
+- [ ]
+- [ ]
 
 ### Lanyard & Badges
 
-- [] Badge Design
-- [] Lead retrieval considerations 
-- []
-- []
-- []
+- [ ] Badge Design
+- [ ] Lead retrieval considerations 
+- [ ] Different badges for different attendee types?
+- [ ]
+- [ ]
 
 ### Print Program
 
-- [] Determine who will be making the print program
-- [] Print program cover design
-- [] Create dropbox folder for content
-- [] Have the print designer create a floor plan
-- [] Email all speakers asking them to make sure their bios and desc are current
-- [] Save that email in this repo for future reference
-- [] Email sponsors multiple times about the print program deadlines
-- [] Save those [generic] emails in this repo for future reference
-- [] Export content from app
-- [] Create a spreadsheet for print program change requests
-- [] Have someone review the print program
-- [] Determine how many print programs to order
-- [] Order them
-- []
-- []
-- []
-- []
-- []
+- [ ] Determine who will be making the print program
+- [ ] Print program cover design
+- [ ] Create dropbox folder for content
+- [ ] Have the print designer create a floor plan
+- [ ] Email all speakers asking them to make sure their bios and desc are current
+- [ ] Save that email in this repo for future reference
+- [ ] Email sponsors multiple times about the print program deadlines
+- [ ] Save those [generic] emails in this repo for future reference
+- [ ] Export content from app
+- [ ] Create a spreadsheet for print program change requests
+- [ ] Have someone review the print program
+- [ ] Determine how many print programs to order
+- [ ] Order them
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Printed Schedule Handout
 
-- [] Compile a list of all events (rooms, times)
-- []
-- []
-- []
-- []
+- [ ] Compile a list of all events (rooms, times)
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Mobile App
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Visa Letters
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
 
 ### Feedback & Thanks
 
-- []
-- []
-- []
-- []
-- []
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
