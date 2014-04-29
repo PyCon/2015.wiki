@@ -1,8 +1,16 @@
+### PyCon Reset
+
+- [] Create a new PyCon repo (wiki, etc)
+- [] Review the survey results
+- []
+- []
+- []
+
 ### PyCon Staff
 
 - [] Reset/cull staff mailing list (pycon-staff@python.org)
 - [] Determine PyCon staff roles
-- [] Update staff page
+- [] Update staff page on the site
 - [] Succession planning
 - []
 
@@ -15,9 +23,9 @@
 - []
 - []
 
-### Blog
+### Blog etc
 
-- []
+- [] Schedule Tweets
 - []
 - []
 - []
@@ -40,7 +48,11 @@
 - [] Encourage sponsors to add their job postings to the site
 - [] 
 - []
+- [] 
 - []
+- [] 
+- []
+- [] Thank the sponsors
 
 ### Website
 
@@ -60,7 +72,7 @@
 
 - [] Move the PyCon blog off blogger
 - [] Solve the mass email problem (mailgun?)
-- [] 
+- [] Update pycon.org site to be more current
 - []
 - []
 
@@ -82,7 +94,7 @@
 
 ### Call for Proposals
 
-- []
+- [] Update the call for proposal pages
 - []
 - []
 - []
@@ -118,6 +130,8 @@
 ### Talks
 
 - [] Reset the pycon-pc@python.org mailing list
+- [] Call for proposals
+- []
 - []
 - []
 - []
@@ -126,7 +140,9 @@
 - [] Save those emails in this repo for future reference
 - [] Determine the talk schedule
 - [] Publish the talk schedule
-- [] Email all speakers
+- [] Email all speakers with A/V requirements
+- []
+- []
 
 ### Tutorials
 
@@ -136,7 +152,8 @@
 - [] Communicate the stipend amount in the accept emails 
 - [] Draft & send the accept/decline emails
 - [] Save those emails in this repo for future reference 
-- []
+- [] Email all instructors with A/V requirements
+- [] Save that email in this repo for future reference 
 - []
 - []
 - []
@@ -151,13 +168,16 @@
 
 ### Poster Sessions
 
-- []
+- [] Call for proposals
 - []
 - []
 - []
 - []
 - [] Draft & send the accept/decline emails
 - [] Save those emails in this repo for future reference 
+- [] Email all instructors with the poster dimensions etc
+- [] Save that email in this repo for future reference 
+- []
 
 ### Lightning Talks
 
@@ -221,40 +241,66 @@
 
 ### 5K Fun Run
 
-- []
+- [] Determine a free location for the fun run
+- [] Determine when the fun run will take page
+- [] Determine which charity the fun run money will go to
+- [] Create registration for the fun run
+- [] Determine how bibs and timing will happen
+- [] Water
+- [] T-shirts
+- [] Transfer money to the charity
+- [] Email all participants before the race with logistics
+- [] Save that email in this repo for future reference 
+- [] Email all participants after the race with results
+- [] Save that email in this repo for future reference 
 - []
 - []
 - []
 - []
 
-### Charity Auction
+### PyLadies Auction
 
-- []
-- []
-- []
+- [] Update the PyLadies auction page on the site 
+- [] Encourage sponsors to submit items for the auction
+- [] Create a list of items that are well suited for the auction
+- [] Seed the auction with some fun PSF stuff?
+- [] Create registration for the auction
+- [] Staff the auction
+- [] Determine how payment will work
+- [] Determine how to collect the registration fee (at the door)
+- [] Thank sponsors and auction winners
 - []
 - []
 
 ### PyCon Dinners
 
-- []
-- []
+- [] Determine how many PyCon Dinners we'll have
+- [] Determine the cost of each dinner
+- [] Determine where those dinners will be held
+- [] Determine the dinner themes
+- [] Determine who will host those dinners
+- [] Create registration for the dinners
+- [] Dinner ticket collection
 - []
 - []
 - []
 
 ### Explore Montreal
 
-- []
-- []
-- []
+- [] Determine which days Explore Montreal will happen
+- [] Determine the Explore Montreal activities
+- [] Update the Explore Montreal page on the site
+- [] Need a meet here sign near the registration desk 
+- [] Create registration for Explore Montreal 
+- [] Email all participants before PyCon with logistics
+- [] Save that email in this repo for future reference 
 - []
 - []
 
 ### PyLadies Lunch
 
-- []
-- []
+- [] Update the PyLadies lunch page on the site
+- [] Create registration for the PyLadies Lunch
 - []
 - []
 - []
