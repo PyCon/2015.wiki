@@ -381,7 +381,7 @@
 
 ### Swag
 
-- [ ]
+- [ ] PyCon stickers
 - [ ]
 - [ ]
 - [ ]
