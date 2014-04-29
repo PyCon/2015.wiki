@@ -1,12 +1,7 @@
 ### PyCon Reset
 
 - [x] Create a new PyCon repo (wiki, etc)
-- [ ] Review the survey results
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [ ] Review the past PyCon survey results
 
 ### PyCon Staff
 
@@ -14,11 +9,7 @@
 - [ ] Determine PyCon staff roles
 - [ ] Update staff page on the site
 - [ ] Succession planning
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [ ] Collect staff phone numbers and mailing addresses before PyCon
 
 ### Budget
 
@@ -36,19 +27,11 @@
 - [ ] Determine budget for swag
 - [ ] Determine budget for t-shirts
 - [ ] Determine budget for the opening reception
-- [ ]
-- [ ]
-- [ ] 
-- [ ]
-- [ ]
 - [ ] Review budget with the PSF board
-- [ ] 
-- [ ]
-- [ ]
 
 ### Communications
 
-- [ ] Schedule tweets
+- [ ] Schedule tweets this year
 - [ ] Email all attendees 1 month before PyCon
 - [ ] Blog call for launch day sponsors
 - [ ] Blog site launch
@@ -89,21 +72,23 @@
 - [ ] Blog PyCon re-cap
 - [ ] Blog Thanks!
 
-
 ### Sponsors
 
 - [ ] Review & update sponsorship prospectus
-- [ ] Call for launch day sponsors 
+- [ ] Create guidelines for sponsor swag
+- [ ] Call for launch day sponsors
+- [ ] Create ad guide for sponsors (sizes, formats, etc)
 - [ ] Create sponsors manual
-- [ ] Collect the sponsor assets for the print program
-- [ ] Encourage sponsors to add their job postings to the site
+- [ ] Update sponsor information on the site
+- [ ] Email sponsors - encourage them to add their job postings to the site
+- [ ] Email sponsors - encourage them to participate in the job fair
+- [ ] Email sponsors - encourage them to participate in the pyladies auction
+- [ ] Email sponsors - reminders about print program assets
 - [ ] Tweet each sponsor as they sign-up
-- [ ]
-- [ ] 
-- [ ]
-- [ ] 
-- [ ]
-- [ ] Thank the sponsors
+- [ ] Collect the sponsor assets for the print program
+- [ ] Help coordinate sponsor after parties
+- [ ] Thanks sponsors on-site during booth setup
+- [ ] Send out a sponsor satisfaction survey
 
 ### Website
 
@@ -114,18 +99,13 @@
 - [ ] Determine who will be making these improvements
 - [ ] Replace all references to 2014 with 2015
 - [ ] Review all content to make sure it's current
-- [ ]
-- [ ]
-- [ ]
-- [ ]
 
 ### Misc Tech
 
 - [ ] Move the PyCon blog off blogger
 - [ ] Solve the mass email problem (mailgun?)
 - [ ] Update pycon.org site to be more current
-- [ ]
-- [ ]
+- [ ] Password manager
 
 ### Keynote Selection
 
@@ -141,17 +121,6 @@
 - [ ] Reimburse keynotes for flights
 - [ ] Select a keynote master of ceremonies
 - [ ] Thank the keynotes
-- [ ] 
-- [ ]
-- [ ]
-
-### Call for Proposals
-
-- [ ] Update the call for proposal pages
-- [ ]
-- [ ]
-- [ ]
-- [ ]
 
 ### Financial Aid
 
@@ -167,88 +136,87 @@
 - [ ] Get money from the bank
 - [ ] On-site grant administration
 - [ ] Put money back in the bank
-- [ ] 
-- [ ] 
-- [ ] 
 
 ### Registration
 
+- [ ] Reset the pycon-reg@python.org mailing list
 - [ ] Determine which events will use the PyCon registration system
 - [ ] Determine which events will use something else like Eventbrite
 - [ ] Determine this year's conference prices
 - [ ] Update the registration pages with prices etc
 - [ ] Make sure the registration system supports unicode characters
-- [ ] Make the registration page "look" better
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [ ] Make the registration page "looks" better
+- [ ] Add a registration FAQ to the registration menu
+- [ ] Help answer misc emails to the registration mailing list
 
 ### Talks
 
 - [ ] Reset the pycon-pc@python.org mailing list
-- [ ] Call for proposals
+- [ ] Update the call for proposal pages
+- [ ] Enable talk proposals on the site 
 - [ ] Review proposals
 - [ ] Provide proposal feedback
 - [ ] Draft & send the accept/decline emails
 - [ ] Save those emails in this repo for future reference
 - [ ] Determine the talk schedule
 - [ ] Publish the talk schedule
-- [ ] Email all speakers with A/V requirements
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [ ] Email all speakers with A/V requirements etc before PyCon
+- [ ] Save that email in this repo for future reference
+- [ ] Create registration for a program committee lunch
 
 ### Tutorials
 
-- [ ] Call for proposals
+- [ ] Update the call for proposal pages
+- [ ] Enable tutorial proposals on the site 
 - [ ] Review proposals
 - [ ] Provide proposal feedback
 - [ ] Determine tutorial stipend amount
 - [ ] Communicate the stipend amount in the accept emails 
 - [ ] Draft & send the accept/decline emails
 - [ ] Save those emails in this repo for future reference
+- [ ] Create a form to collect instructor info (address, tax info, etc)
 - [ ] Schedule the tutorials
 - [ ] Publish the tutorial schedule on the site (without room numbers)
 - [ ] Monitor attendance numbers, cap tutorials, etc
-- [ ] Update the tutorial schedule on the site with room numbers, based in enrollment
-- [ ] Email all instructors with A/V requirements
+- [ ] Update the tutorial schedule on the site with room numbers, based on enrollment
+- [ ] Email all instructors with A/V requirements etc before PyCon
 - [ ] Save that email in this repo for future reference
+- [ ] Prepare a tutorial survey
+- [ ] Create registration for a tutorial instructors lunch
 - [ ] Drop printed material (or an alternative) off in each room
 - [ ] Take tutorial attendance
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [ ] Distribute tutorial survey link
+
+### Poster Sessions
+
+- [ ] Update the call for proposal pages
+- [ ] Enable poster proposals on the site
+- [ ] Review proposals
+- [ ] Provide proposal feedback
+- [ ] Determine how many posters we can accept
+- [ ] Draft & send the accept/decline emails
+- [ ] Save those emails in this repo for future reference
+- [ ] Publish the list of accepted posters
+- [ ] Make sure a bulletin board is ordered for each poster presenter
+- [ ] Make sure a table + chair is ordered for each poster presenter
+- [ ] Make sure the presenters know that they will not have access to power
+- [ ] Supplies for hanging the posters?
+- [ ] Email all instructors with the bulletin board dimensions etc
+- [ ] Save that email in this repo for future reference 
 
 ### Sponsor Workshops
 
 - [ ] Only one day this year (the Thursday)
-- [ ] Update sponsors workshop page on the site
+- [ ] Enable workshop proposals on the site 
+- [ ] Have each sponsor enter a bio and workshop proposal
+- [ ] Accept the workshop proposals
+- [ ] Schedule the sponsor workshops on the site
 - [ ] Create registration for the sponsor workshops
-- [ ] 
-- [ ]
-- [ ] 
-- [ ]
-
-### Poster Sessions
-
-- [ ] Call for proposals
-- [ ] Review proposals
-- [ ] Provide proposal feedback
-- [ ] Draft & send the accept/decline emails
-- [ ] Save those emails in this repo for future reference 
-- [ ] Email all instructors with the poster dimensions etc
-- [ ] Save that email in this repo for future reference 
-- [ ] 
-- [ ]
-- [ ]
 
 ### Lightning Talks
 
-- [ ] On-site selection only
-- [ ]
+- [ ] On-site selection only (update the proposals page to reflect this)
+- [ ] TODO
 - [ ]
 - [ ]
 - [ ]
@@ -256,26 +224,29 @@
 ### Open Spaces
 
 - [ ] On-site selection only
-- [ ]
+- [ ] TODO
 - [ ]
 - [ ]
 - [ ]
 
 ### Sprints
 
-- [ ]
-- [ ]
-- [ ]
+- [ ] Update the sprints pages on the site
 - [ ] Encourage projects to have a list of easy tickets ready and publish them beforehand
-- [ ]
+- [ ] Brainstorm ways to make sprints friendlier to new contributors
+- [ ] Make sure sprint supplies have been ordered
+- [ ] Create the sprint room allocation boards
+- [ ] Make sure sprinters know when & where lunch is so food isn't wasted
+- [ ] Check the temperature of the sprints rooms
 
 ### Young Coders
 
 - [ ] Determine who will teach the Friday class
 - [ ] Determine who will teach the Saturday class
 - [ ] Update the Young Coders page on the site
-- [ ] Setup registration for Young Coders
-- [ ] Publicize Young Coders
+- [ ] Create registration for Young Coders - students
+- [ ] Create registration for Young Coders - TAs
+- [ ] Publicize Young Coders locally
 - [ ] Order the necessary tech 
 - [ ] Setup and teardown volunteers
 - [ ] Content needs to be sent to the printer
@@ -284,23 +255,17 @@
 - [ ] Save that email in this repo for future reference
 - [ ] Consent forms need to be printed
 - [ ] Save that consent form in this repo for future reference
-- [ ]
-- [ ]
-- [ ]
-- [ ]
 
 ### Education Summit
 
-- [ ]
-- [ ]
+- [ ] TODO
 - [ ]
 - [ ]
 - [ ]
 
 ### Language Summit
 
-- [ ]
-- [ ]
+- [ ] TODO
 - [ ]
 - [ ]
 - [ ]
@@ -311,7 +276,9 @@
 - [ ] Determine when the fun run will take page
 - [ ] Determine which charity the fun run money will go to
 - [ ] Create registration for the fun run
+- [ ] Update the 5k fun run page on the site
 - [ ] Determine how bibs and timing will happen
+- [ ] Make sure insurance was purchased
 - [ ] Water
 - [ ] T-shirts
 - [ ] Transfer money to the charity
@@ -319,10 +286,7 @@
 - [ ] Save that email in this repo for future reference 
 - [ ] Email all participants after the race with results
 - [ ] Save that email in this repo for future reference 
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [ ] Announce the 5k fun run winners in a plenary
 
 ### PyLadies Auction
 
@@ -333,10 +297,9 @@
 - [ ] Create registration for the auction
 - [ ] Staff the auction
 - [ ] Determine how payment will work
-- [ ] Determine how to collect the registration fee (at the door)
+- [ ] Determine how to collect the registration fee at the door
+- [ ] Auction supplies
 - [ ] Thank sponsors and auction winners
-- [ ]
-- [ ]
 
 ### PyCon Dinners
 
@@ -346,10 +309,10 @@
 - [ ] Determine the dinner themes
 - [ ] Determine who will host those dinners
 - [ ] Create registration for the dinners
-- [ ] Dinner ticket collection
-- [ ]
-- [ ]
-- [ ]
+- [ ] Update the PyCon Dinners page on the site
+- [ ] Arrange and communicate the A/V requirements, layout, etc
+- [ ] On-site dinner ticket collection
+- [ ] Thank the dinner hosts
 
 ### Explore Montreal
 
@@ -360,36 +323,25 @@
 - [ ] Create registration for Explore Montreal 
 - [ ] Email all participants before PyCon with logistics
 - [ ] Save that email in this repo for future reference 
-- [ ]
-- [ ]
 
 ### PyLadies Lunch
 
 - [ ] Update the PyLadies lunch page on the site
 - [ ] Create registration for the PyLadies Lunch
-- [ ]
-- [ ]
-- [ ]
-
-### Misc Lunches
-
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
 
 ### Swag
 
-- [ ] PyCon stickers
-- [ ]
+- [ ] Design PyCon stickers
+- [ ] Order PyCon stickers
+- [ ] Design PyCon swag bag
+- [ ] Order PyCon swag bag
 - [ ]
 - [ ]
 - [ ]
 
 ### Expo Hall
 
-- [ ]
+- [ ] TODO
 - [ ]
 - [ ]
 - [ ]
@@ -397,7 +349,7 @@
 
 ### Job Fair
 
-- [ ]
+- [ ] TODO
 - [ ]
 - [ ]
 - [ ]
@@ -405,7 +357,7 @@
 
 ### Startup Row
 
-- [ ]
+- [ ] TODO
 - [ ]
 - [ ]
 - [ ]
@@ -413,7 +365,7 @@
 
 ### Opening Reception
 
-- [ ]
+- [ ] TODO
 - [ ]
 - [ ]
 - [ ]
@@ -421,7 +373,7 @@
 
 ### After Parties
 
-- [ ]
+- [ ] TODO
 - [ ]
 - [ ]
 - [ ]
@@ -435,14 +387,10 @@
 - [ ] Create registration for childcare 
 - [ ] Email people registered for childcare just before PyCon
 - [ ] Save that email in this repo for future reference
-- [ ]
-- [ ]
-- [ ]
-- [ ]
 
 ### Outreach
 
-- [ ]
+- [ ] TODO
 - [ ]
 - [ ]
 - [ ]
@@ -450,7 +398,7 @@
 
 ### Code of Conduct
 
-- [ ]
+- [ ] TODO
 - [ ]
 - [ ]
 - [ ]
@@ -458,19 +406,20 @@
 
 ### Volunteers
 
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [ ] Update the volunteer pages on the site
+- [ ] Do *not* reset the organizers mailing list pycon-organizers@python.org
+- [ ] Help answer emails on the organizers mailing list
+- [ ] Create the on-site volunteering spreadsheet (reg desk, swag had out, etc)
+- [ ] Email volunteers before PyCon with more details, where they should meet etc
 
 ### Session Chairs & Runners
 
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [ ] Add session staff sign-up to the schedule - the [s] buttons on the schedule
+- [ ] Call for session chairs and runners
+- [ ] Make sure those session volunteers have registered and are still attending 
+- [ ] Email all session chairs and runners before the conference with more info
+- [ ] Save that email in this repo for future reference 
+- [ ] Make sure session staff know about any messages that should be announced
 
 ### Opening & Closing Messages
 
@@ -479,15 +428,11 @@
 - [ ] Have the survey ready for the closing messages
 - [ ] Raffles?
 - [ ] Awards?
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [ ] Announce 5k fun run winners
 
 ### Staff Room
 
-- [ ]
+- [ ] Staff room supplies
 - [ ]
 - [ ]
 - [ ]
@@ -495,7 +440,7 @@
 
 ### Green Room
 
-- [ ]
+- [ ] Green room supplies
 - [ ]
 - [ ]
 - [ ]
@@ -508,19 +453,46 @@
 - [ ] PyVideo
 - [ ] Slides
 - [ ] Video Editing
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
 
 ### Food
 
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ] 
+- [ ] Publish menu online this year, so that people know what they can eat etc
+- [ ] Menu: Language Summit, Morning Break
+- [ ] Menu: Language Summit, Lunch
+- [ ] Menu: Language Summit, Afternoon Break
+- [ ] Menu: Education Summit, Morning Break
+- [ ] Menu: Education Summit, Lunch
+- [ ] Menu: Education Summit, Afternoon Break
+- [ ] Menu: Tutorials, Day 1, Morning Break
+- [ ] Menu: Tutorials, Day 1, Lunch
+- [ ] Menu: Tutorials, Day 1, Afternoon Break
+- [ ] Menu: Tutorials, Day 2, Morning Break
+- [ ] Menu: Tutorials, Day 2, Lunch
+- [ ] Menu: Tutorials, Day 2, Afternoon Break
+- [ ] Menu: Conference, Day 1, Breakfast
+- [ ] Menu: Conference, Day 1, Morning Break
+- [ ] Menu: Conference, Day 1, Lunch
+- [ ] Menu: Conference, Day 1, Afternoon Break
+- [ ] Menu: Conference, Day 2, Breakfast
+- [ ] Menu: Conference, Day 2, Morning Break
+- [ ] Menu: Conference, Day 2, Lunch
+- [ ] Menu: Conference, Day 2, Afternoon Break
+- [ ] Menu: Conference, Day 3, Breakfast
+- [ ] Menu: Conference, Day 3, Morning Break
+- [ ] Menu: Conference, Day 3, Lunch
+- [ ] Menu: Sprints, Day 1, Lunch
+- [ ] Menu: Sprints, Day 2, Lunch
+- [ ] Menu: Sprints, Day 3, Lunch
+- [ ] Menu: Sprints, Day 4, Lunch
+- [ ] Menu: Opening Reception
+- [ ] Menu: PyLadies Auction
+- [ ] Menu: PyLadies lunch
+- [ ] Menu: PSF lunch
+- [ ] Menu: Program Committee lunch
+- [ ] Menu: Tutorial Instructors lunch
+- [ ] Menu: Staff room coffee etc
+- [ ] Menu: Green room coffee etc
+- [ ] Menu: Water in the hallways
 
 ### Venue Room Allocation
 
@@ -546,7 +518,7 @@
 
 ### Signage
 
-- [ ] 
+- [ ] TODO
 - [ ]
 - [ ]
 - [ ]
@@ -557,20 +529,15 @@
 - [ ] Determine a printer
 - [ ] Publish the sizes & t-shirt brand in advance
 - [ ] Design
-- [ ] Staff shirts?
-- [ ] Fun run shirts?
+- [ ] Staff shirts
+- [ ] Fun run shirts
 - [ ] Order them
-- [ ]
-- [ ]
-- [ ]
 
 ### Lanyard & Badges
 
 - [ ] Badge Design
 - [ ] Lead retrieval considerations 
-- [ ] Different badges for different attendee types?
-- [ ]
-- [ ]
+- [ ] Different badges for different attendee types
 
 ### Print Program
 
@@ -587,11 +554,6 @@
 - [ ] Have someone review the print program
 - [ ] Determine how many print programs to order
 - [ ] Order them
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
 
 ### Printed Schedule Handout
 
@@ -603,7 +565,7 @@
 
 ### Mobile App
 
-- [ ]
+- [ ] TODO
 - [ ]
 - [ ]
 - [ ]
@@ -611,7 +573,7 @@
 
 ### Visa Letters
 
-- [ ]
+- [ ] TODO
 - [ ]
 - [ ]
 - [ ]
@@ -619,8 +581,7 @@
 
 ### Feedback & Thanks
 
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [ ] Have survey ready before PyCon
+- [ ] Have thank you blog post mostly written before PyCon
+- [ ] Have staff thank-yous ready before PyCon
+- [ ] Don't forget on-site volunteers
