@@ -426,7 +426,6 @@
 
 ### Childcare
 
-- [ ] Determine childcare budget
 - [ ] Determine who will be providing childcare
 - [ ] Determine the cost per child per day
 - [ ] Update the childcare page on the site
