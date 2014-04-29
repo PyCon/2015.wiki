@@ -17,7 +17,24 @@
 ### Budget
 
 - [ ] Brainstorm fun ideas
-- [ ] Create budget
+- [ ] Determine budget for press
+- [ ] Determine budget for design
+- [ ] Determine budget for website
+- [ ] Determine budget for childcare
+- [ ] Determine budget for 5k fun run
+- [ ] Determine budget for charity auction
+- [ ] Determine budget for financial aid
+- [ ] Determine budget for explore montreal
+- [ ] Determine budget for the pycon dinners
+- [ ] Determine budget for open spaces
+- [ ] Determine budget for swag
+- [ ] Determine budget for t-shirts
+- [ ] Determine budget for the opening reception
+- [ ]
+- [ ]
+- [ ] 
+- [ ]
+- [ ]
 - [ ] Review budget with the PSF board
 - [ ] 
 - [ ]
@@ -86,6 +103,8 @@
 - [ ] Blog/tweet the keynote selections
 - [ ] Create talk proposals for the keynotes, so that they can be scheduled 
 - [ ] Assign someone to be "responsible" for each keynote (as in keynote happiness)
+- [ ] Book the keynote hotel rooms
+- [ ] Reimburse keynotes for flights
 - [ ] Select a keynote master of ceremonies
 - [ ] Thank the keynotes
 - [ ] 
@@ -103,8 +122,11 @@
 ### Financial Aid
 
 - [ ] Reset the pycon-aid@python.org mailing list
+- [ ] Determine the financial aid ticket price
+- [ ] Determine the financial aid tiers
+- [ ] Determine the financial aid selection criteria 
 - [ ] Update the financial workflow in the app
-- [ ] Update the financial aid page with current info
+- [ ] Update the financial aid page on the site
 - [ ] Draft & send the accept/decline emails
 - [ ] Save those emails in this repo for future reference
 - [ ] Get money from the bank
@@ -151,9 +173,16 @@
 - [ ] Determine tutorial stipend amount
 - [ ] Communicate the stipend amount in the accept emails 
 - [ ] Draft & send the accept/decline emails
-- [ ] Save those emails in this repo for future reference 
+- [ ] Save those emails in this repo for future reference
+- [ ] Schedule the tutorials
+- [ ] Publish the tutorial schedule on the site (without room numbers)
+- [ ] Monitor attendance numbers, cap tutorials, etc
+- [ ] Update the tutorial schedule on the site with room numbers, based in enrollment
 - [ ] Email all instructors with A/V requirements
-- [ ] Save that email in this repo for future reference 
+- [ ] Save that email in this repo for future reference
+- [ ] Drop printed material (or an alternative) off in each room
+- [ ] Take tutorial attendance
+- [ ]
 - [ ]
 - [ ]
 - [ ]
