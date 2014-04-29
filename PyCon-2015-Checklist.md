@@ -474,9 +474,9 @@
 - [ ] Sprints
 - [ ] Misc Lunches
 - [ ] PyLadies Lunch
-- [ ] 
-- [ ] 
-- [ ] 
+- [ ] Expo Hall
+- [ ] Lunches
+- [ ] Breaks
 
 
 ### Signage
