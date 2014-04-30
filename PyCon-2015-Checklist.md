@@ -134,6 +134,9 @@
 - [ ] Update the financial workflow in the app
 - [ ] Update the financial aid page on the site
 - [ ] Review the financial aid applications
+- [ ] Generate financial aid promo codes for registration
+- [ ] Make sure financial aid recipients can register for one tutorial at a reduced rate
+- [ ] Make sure financial aid recipients know about the free sponsor workshops
 - [ ] Draft & send the accept/decline emails
 - [ ] Save those emails in this repo for future reference
 - [ ] Be prepared to answer a lot of email from financial aid recipients with questions
