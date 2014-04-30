@@ -88,6 +88,7 @@
 - [ ] Tweet each sponsor as they sign-up
 - [ ] Collect the sponsor assets for the print program
 - [ ] Help coordinate sponsor after parties
+- [ ] Help answer the emails from sponsors with questions
 - [ ] Thank sponsors on-site during booth setup
 - [ ] Send out a sponsor satisfaction survey
 
