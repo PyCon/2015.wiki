@@ -74,6 +74,8 @@
 - [ ] Blog about the location of PyCon 2016 & 2017
 - [ ] Blog PyCon re-cap
 - [ ] Blog Thanks!
+- [ ] Monitor twitter on-site during PyCon
+- [ ] Tweet events as they happen on-site during PyCon
 
 ### Sponsors
 
