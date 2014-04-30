@@ -1,12 +1,13 @@
 ### PyCon Reset
 
 - [x] Create a new PyCon repo (wiki, etc)
+- [ ] Fill existing PyCon staff roles (use wiki, since site isn't launched yet)
+- [ ] Identify and fill new staff roles
 - [ ] Review the past PyCon survey results
 
 ### PyCon Staff
 
 - [ ] Reset/cull staff mailing list (pycon-staff@python.org)
-- [ ] Determine PyCon staff roles
 - [ ] Update staff page on the site
 - [ ] Succession planning
 - [ ] Collect staff phone numbers and mailing addresses before PyCon
