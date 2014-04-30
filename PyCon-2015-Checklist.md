@@ -1,6 +1,6 @@
 ### PyCon Reset
 
-- [x] Create a new PyCon repo (wiki, etc)
+- [x] [April 28th] Create a new PyCon repo (wiki, etc)
 - [ ] Fill existing PyCon staff roles (use wiki, since site isn't launched yet)
 - [ ] Identify and fill new staff roles
 - [ ] Review the past PyCon survey results
