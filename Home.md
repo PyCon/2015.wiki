@@ -13,18 +13,13 @@ PyCon is organized and run by volunteers from the Python community.
 **Help is very much appreciated!**
 
 - Join the team: [Organizers Mailing List](http://mail.python.org/mailman/listinfo/pycon-organizers)
-
 - Help us out: [PyCon 2015 Tasks](https://github.com/PyCon/2015/issues)
- 
-- Learn more: [PyCon 2015 Wiki](https://github.com/PyCon/2015/wiki)
 
 Links
 =====
 
 - [PyCon 2015 Staff List](https://github.com/PyCon/2015/wiki/PyCon-2015-Staff-List)
-
 - [PyCon 2015 Checklist](https://github.com/PyCon/2015/wiki/PyCon-2015-Checklist)
-
 - [PyCon 2015 Minestones](https://github.com/PyCon/2015/wiki/PyCon-2015-Minestones)
 
 Tentative Dates
