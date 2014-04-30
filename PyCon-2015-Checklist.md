@@ -277,10 +277,7 @@
 
 ### Language Summit
 
-- [ ] TODO
-- [ ]
-- [ ]
-- [ ]
+- [ ] This is largely handled by the core developers, just facilitate 
 
 ### 5K Fun Run
 
