@@ -30,6 +30,7 @@
 - [ ] Determine budget for t-shirts
 - [ ] Determine budget for the opening reception
 - [ ] Review budget with the PSF board
+- [ ] Enter all PyCon expenses
 
 ### Communications
 
