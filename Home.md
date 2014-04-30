@@ -23,7 +23,7 @@ Links
 
 - [PyCon 2015 Staff List](https://github.com/PyCon/2015/wiki/PyCon-2015-Staff-List)
 
-- Checklist: [PyCon 2015 Checklist](https://github.com/PyCon/2015/wiki/PyCon-2015-Checklist)
+- [PyCon 2015 Checklist](https://github.com/PyCon/2015/wiki/PyCon-2015-Checklist)
 
 Tentative Dates
 ===============
