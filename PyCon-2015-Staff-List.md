@@ -30,7 +30,7 @@
 - 5k Charity Run Coordinators:
 - Charity Auction Coordinator:
 - Explore Montreal Coordinators: 
-- PyCon Dinners Coordinator:
+- PyCon Dinners Coordinators:
 - Swag Head:
 - Memories Officer:
 - Registration Desk Head: 
