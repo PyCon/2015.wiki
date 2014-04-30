@@ -323,7 +323,8 @@
 - [ ] Create registration for the dinners
 - [ ] Update the PyCon Dinners page on the site
 - [ ] Arrange and communicate the A/V requirements, layout, etc
-- [ ] On-site dinner ticket collection
+- [ ] Check-in with the dinners hosts in the weeks prior to the confernece
+- [ ] On-site dinner ticket collection (two PyCon volunteers per dinner)
 - [ ] Thank the dinner hosts
 
 ### Explore Montreal
