@@ -452,13 +452,17 @@
 - [ ] Prepare staff + speaker check-in board
 - [ ] Prepare and print session staff + speaker information sheets ("Green Room" folder in Google Drive)
 - [ ] 
-- [ ]
+- [ ] 
 
 ### A/V
 
 - [ ] Determine which company will be doing the A/V
 - [ ] Who's creating video splash screen?
 - [ ] Video Editing?
+- [ ] Create new YouTube channel for the current year under the PyCon account (David Wolever has login info)
+- [ ] Create spreadsheet with YouTube video titles + descriptions for A/V crew to copy+paste into YouTube; video crew will paste YouTube video URLs into this spreadsheet.
+- [ ] Make sure that spreadsheet includes the DO NOT PUBLISH flag 
+- [ ] Ping PyVideo with URL for the spreadsheet (Will or Sheila)
 
 ### PyCon Videos
 
