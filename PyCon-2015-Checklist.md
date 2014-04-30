@@ -203,6 +203,7 @@
 - [ ] Make sure a bulletin board is ordered for each poster presenter
 - [ ] Make sure a table + chair is ordered for each poster presenter
 - [ ] Make sure the presenters know that they will not have access to power
+- [ ] Create a poster session map for the print program
 - [ ] Supplies for hanging the posters?
 - [ ] Email all instructors with the bulletin board dimensions etc
 - [ ] Save that email in this repo for future reference 
