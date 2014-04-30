@@ -244,11 +244,13 @@
  - 
 
 ### Week 50 (April 6, 2015 - April 12, 2015)
+ - PyCon 2015!
  - 
  - 
  - 
 
 ### Week 51 (April 13, 2015 - April 19, 2015)
+ - PyCon 2015!
  - 
  - 
  - 
