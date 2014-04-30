@@ -321,6 +321,7 @@
 - [ ] Update the PyCon Dinners page on the site
 - [ ] Arrange and communicate the A/V requirements, layout, etc
 - [ ] Check-in with the dinners hosts in the weeks prior to the conference
+- [ ] Have the registration desk print off the dinner attendee lists at 5pm before the dinner
 - [ ] On-site dinner ticket collection (two PyCon volunteers per dinner)
 - [ ] Thank the dinner hosts
 
