@@ -207,7 +207,7 @@
 - [ ] Make sure the presenters know that they will not have access to power
 - [ ] Create a poster session map for the print program
 - [ ] Supplies for hanging the posters?
-- [ ] Email all instructors with the bulletin board dimensions etc
+- [ ] Email all presenters with the bulletin board dimensions etc
 - [ ] Save that email in this repo for future reference 
 
 ### Sponsor Workshops
