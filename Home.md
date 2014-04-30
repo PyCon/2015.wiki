@@ -25,6 +25,8 @@ Links
 
 - [PyCon 2015 Checklist](https://github.com/PyCon/2015/wiki/PyCon-2015-Checklist)
 
+- [PyCon 2015 Minestones](https://github.com/PyCon/2015/wiki/PyCon-2015-Minetsones)
+
 Tentative Dates
 ===============
 
