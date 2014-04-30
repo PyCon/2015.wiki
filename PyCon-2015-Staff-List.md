@@ -16,7 +16,7 @@
 - Lightning Talk Chair:
 - Lightning Talk Co-Chair:
 - Financial Aid Chairs:
-- Session Staff Chairs:
+- Session Staff Chairs: **David Wolever**
 - Startup Row Coordinators:
 - Open Spaces Coordinators:
 - Sprint Coordinators:
