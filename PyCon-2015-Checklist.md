@@ -460,6 +460,14 @@
 - [ ] Slides
 - [ ] Video Editing
 
+### PyCon Pictures
+
+- [ ] Create a flickr group for PyCon pics
+- [ ] Tweet that group from the PyCon twitter account
+- [ ] Create a slide-show with those pics (closing ceremony)
+- [ ]
+- [ ]
+
 ### Food
 
 - [ ] Publish menu online this year, so that people know what they can eat etc
