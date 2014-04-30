@@ -562,6 +562,8 @@
 - [ ] Expo hall cocktail table stickers
 - [ ] Pycon Poster for Auction
 - [ ] Sign for Poster Session
+- [ ] Print open space sign-up board on foam core
+- [ ] Print sprint room sign-up board on foam core
 
 ### T-shirts
 
