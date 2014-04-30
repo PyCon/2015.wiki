@@ -117,7 +117,6 @@
 - [ ] Reach out to the keynotes
 - [ ] Collect the keynote bios and headshots
 - [ ] Update the keynotes page on the site
-- [ ] Blog/tweet the keynote selections
 - [ ] Create talk proposals for the keynotes, so that they can be scheduled 
 - [ ] Assign someone to be "responsible" for each keynote (as in keynote happiness)
 - [ ] Book the keynote hotel rooms
