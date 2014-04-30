@@ -18,9 +18,9 @@
 - Financial Aid Chairs:
 - Session Staff Chairs:
 - Startup Row Coordinators:
-- Open Spaces Coordinator:
+- Open Spaces Coordinators:
 - Sprint Coordinators:
-- Volunteer Coordinator: 
+- Volunteer Coordinators: 
 - Mobile Guide Coordinator:
 - International Travel Coordinator:
 - Python Language Summit Coordinators:
