@@ -9,6 +9,7 @@
 
 - [ ] Reset/cull staff mailing list (pycon-staff@python.org)
 - [ ] Update staff page on the site
+- [ ] Schedule monthly staff meetings
 - [ ] Succession planning
 - [ ] Collect staff phone numbers and mailing addresses before PyCon
 
