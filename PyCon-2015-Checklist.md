@@ -33,6 +33,7 @@
 
 - [ ] Schedule tweets this year
 - [ ] Email all attendees 1 month before PyCon
+- [ ] Do two email blasts to user groups (call for proposals, registration)
 - [ ] Blog call for launch day sponsors
 - [ ] Blog site launch
 - [ ] Blog call for proposals - talks
