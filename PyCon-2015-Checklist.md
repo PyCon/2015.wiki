@@ -106,6 +106,7 @@
 - [ ] Solve the mass email problem (mailgun?)
 - [ ] Update pycon.org site to be more current
 - [ ] Password manager
+- [ ] Notify Freenode as soon as we know our IP for the conference
 
 ### Keynote Selection
 
