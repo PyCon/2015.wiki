@@ -1,0 +1,37 @@
+- PyCon Chair: **Diana Clarke**
+- PyCon Co-Chair: **Mathieu Leduc-Hamel**
+- Next PyCon Chair:
+- Sponsorship Chair:
+- Sponsorship Co-Chair:
+- Publicity Coordinator: **Brian Curtin**
+- Event Coordinator: **Ewa Jodlowska**
+- Tech Lead:
+- Diversity Outreach Chair:
+- Program Committee Chair: **Luke Sneeringer**
+- Program Committee Co-Chair:
+- Tutorials Chair:
+- Tutorials Co-Chair:
+- Posters Chair:
+- Posters Co-Chair:
+- Lightning Talk Chair:
+- Lightning Talk Co-Chair:
+- Financial Aid Chairs:
+- Session Staff Chairs:
+- Startup Row Coordinators:
+- Open Spaces Coordinator:
+- Sprint Coordinators:
+- Volunteer Coordinator: 
+- Mobile Guide Coordinator:
+- International Travel Coordinator:
+- Python Language Summit Coordinators:
+- Education Summit Coordinators:
+- Young Coders Coordinators (English):
+- Young Coders Coordinators (French): 
+- 5k Charity Run Coordinators:
+- Charity Auction Coordinator:
+- Explore Montreal Coordinators: 
+- PyCon Dinners Coordinator:
+- Swag Head:
+- Memories Officer:
+- Registration Desk Head: 
+- PSF Treasurer: **Kurt B. Kaiser**
