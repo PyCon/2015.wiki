@@ -36,13 +36,12 @@ Tentative Dates
 - Registration opens: September 1st, 2014
 - Financial aid application opens: September 1st, 2014
 - Talk and tutorial proposals due: September 15th, 2014
-- Lightning talk proposals due: October 15th, 2014
 - Poster proposals due: November 1st, 2014
 - Startup row application opens: November 15th, 2014
 - Financial aid letters sent out to those giving talks: December 1st, 2014
 - Announce selected talks and tutorials: December 1st, 2014
+- Announce selected posters: December 15th, 2014
 - Announce conference schedule: December 15th, 2014
-- Announce posters: December 15th, 2014
 - Financial aid applications closed: January 1st, 2015
 - Startup row applications due: January 15th, 2015
 - Financial aid awards sent: January 15th, 2015
