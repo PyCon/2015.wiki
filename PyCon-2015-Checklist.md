@@ -448,10 +448,10 @@
 
 ### Green Room
 
-- [ ] Green room supplies
-- [ ]
-- [ ]
-- [ ]
+- [ ] Green room supplies: flipchart paper, 4x150 post-it notes in different colors, pens, printer, printer paper, large analog clock
+- [ ] Prepare staff + speaker check-in board
+- [ ] Prepare and print session staff + speaker information sheets ("Green Room" folder in Google Drive)
+- [ ] 
 - [ ]
 
 ### A/V
