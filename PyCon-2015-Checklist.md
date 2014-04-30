@@ -385,14 +385,6 @@
 - [ ]
 - [ ]
 
-### After Parties
-
-- [ ] TODO
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-
 ### Childcare
 
 - [ ] Determine who will be providing childcare
