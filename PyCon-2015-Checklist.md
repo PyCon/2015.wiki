@@ -348,8 +348,6 @@
 - [ ] Design PyCon swag bag
 - [ ] Order PyCon swag bag
 - [ ] Brainstorm a fun PyCon souvenir (travel mug, etc)
-- [ ]
-- [ ]
 
 ### Expo Hall
 
@@ -476,8 +474,6 @@
 - [ ] Create a flickr group for PyCon pics
 - [ ] Tweet that group from the PyCon twitter account
 - [ ] Create a slide-show with those pics (closing ceremony)
-- [ ]
-- [ ]
 
 ### Food
 
@@ -544,11 +540,29 @@
 
 ### Signage
 
-- [ ] TODO
-- [ ]
-- [ ]
-- [ ]
-- [ ]
+- [ ] Order easels from the venue
+- [ ] Registration desk branding
+- [ ] Podium branding
+- [ ] Floorplan signage, with accessibility info
+- [ ] Meter board for Special Events
+- [ ] Meter board for breakout 1
+- [ ] Meter board for breakout 2
+- [ ] Meter board for breakout 3
+- [ ] Meter board for breakout 4
+- [ ] Meter board for breakout 5
+- [ ] Blank Signs with sleeve to use for directions etc
+- [ ] Poster Session & Job Fair Signs
+- [ ] Startup Row Banner
+- [ ] Swag Bag Distribution Sign
+- [ ] Meter boards for Wednesday Tutorials
+- [ ] Meter boards for Thursday Tutorials
+- [ ] Expo Aisle Hanging Signs
+- [ ] Opening Reception sponsor banner
+- [ ] Open spaces sponsored by banner
+- [ ] Coffee break sponsored by banner
+- [ ] Expo hall cocktail table stickers
+- [ ] Pycon Poster for Auction
+- [ ] Sign for Poster Session
 
 ### T-shirts
 
