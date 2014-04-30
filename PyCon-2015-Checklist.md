@@ -455,10 +455,14 @@
 ### A/V
 
 - [ ] Determine which company will be doing the A/V
-- [ ] Video splash screen
+- [ ] Who's creating video splash screen?
+- [ ] Video Editing?
+
+### PyCon Videos
+
 - [ ] PyVideo
-- [ ] Slides
-- [ ] Video Editing
+- [ ] YouTube account
+- [ ] Slides?
 
 ### PyCon Pictures
 
