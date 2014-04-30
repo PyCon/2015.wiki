@@ -416,6 +416,7 @@
 - [ ] Help answer emails on the organizers mailing list
 - [ ] Create the on-site volunteering spreadsheet (reg desk, swag had out, etc)
 - [ ] Email volunteers before PyCon with more details, where they should meet etc
+- [ ] Save those emails in this repo for future reference 
 
 ### Session Chairs & Runners
 
