@@ -2,19 +2,20 @@
  - PyCon 2014 wrap up
  - PyCon 2105 staff list
  - PyCon 2015 repo, wiki, kick-off
+ - PyCon 2015 branding meetings
 
 ### Week 2 (May 5, 2014 - May 11, 2014)
- - 
+ - PyCon 2015 branding meetings
  - 
  - 
 
 ### Week 3 (May 12, 2014 - May 18, 2014)
- - 
+ - PyCon 2015 branding meetings
  - 
  - 
 
 ### Week 4 (May 19, 2014 - May 25, 2014)
- - 
+ - PyCon 2015 branding meetings
  - 
  - 
 
