@@ -4,8 +4,8 @@
 - [ ] Fill existing PyCon staff roles (use wiki, since site isn't launched yet)
 - [ ] Identify and fill new staff roles
 - [ ] Review the past PyCon survey results
-- [ ] Determine [tentative timeline](https://github.com/PyCon/2015/wiki#tentative-dates) dates (attendee focused)
-- [ ] Determine tentative milestone dates (staff focused)
+- [ ] Determine [tentative dates](https://github.com/PyCon/2015/wiki#tentative-dates) dates (attendee focused)
+- [ ] Determine tentative milestones (staff focused)
 
 ### PyCon Staff
 
