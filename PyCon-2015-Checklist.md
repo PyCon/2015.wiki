@@ -16,7 +16,6 @@
 ### Budget
 
 - [ ] Brainstorm fun ideas
-- [ ] Determine budget for press
 - [ ] Determine budget for design
 - [ ] Determine budget for website
 - [ ] Determine budget for childcare
@@ -34,6 +33,7 @@
 
 ### Communications
 
+- [ ] Ditch the press releases entirely?
 - [ ] Email all attendees 1 month before PyCon
 - [ ] Do two email blasts to user groups (call for proposals, registration)
 - [ ] Blog call for launch day sponsors
