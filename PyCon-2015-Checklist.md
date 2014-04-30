@@ -145,9 +145,11 @@
 - [ ] Be prepared to answer a lot of email from financial aid recipients with questions
 - [ ] Update the room sharing site, since we will not be pairing people going forward
 - [ ] Let financial aid recipient know to get their invitation letters and visas ASAP
-- [ ] Get money from the bank
+- [ ] Determine how grants will be distributed (cash, paypal, cheque)
+- [ ] Figure out how we can make grant distribution less hard
+- [ ] Get money from the bank (on-site)
 - [ ] On-site grant administration
-- [ ] Put money back in the bank
+- [ ] Put money back in the bank (on-site)
 
 ### Registration
 
