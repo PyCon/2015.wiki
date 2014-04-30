@@ -547,9 +547,11 @@
 ### Print Program
 
 - [ ] Determine who will be making the print program
-- [ ] Print program cover design
+- [ ] Print program cover design & review
 - [ ] Create dropbox folder for content
 - [ ] Have the print designer create a floor plan
+- [ ] Welcome message from the chair
+- [ ] Expo hall booth map
 - [ ] Email all speakers asking them to make sure their bios and desc are current
 - [ ] Save that email in this repo for future reference
 - [ ] Email sponsors multiple times about the print program deadlines
