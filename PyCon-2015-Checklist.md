@@ -135,6 +135,8 @@
 - [ ] Review the financial aid applications
 - [ ] Draft & send the accept/decline emails
 - [ ] Save those emails in this repo for future reference
+- [ ] Be prepared to answer a lot of email from financial aid recipients with questions
+- [ ] Update the room sharing site, since we will not be pairing people going forward
 - [ ] Get money from the bank
 - [ ] On-site grant administration
 - [ ] Put money back in the bank
