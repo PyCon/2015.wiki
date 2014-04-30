@@ -18,6 +18,11 @@ PyCon is organized and run by volunteers from the Python community.
  
 - Learn more: [PyCon 2015 Wiki](https://github.com/PyCon/2015/wiki)
 
+Links
+=====
+
+- [PyCon 2015 Staff List](https://github.com/PyCon/2015/wiki/PyCon-2015-Staff-List)
+
 - Checklist: [PyCon 2015 Checklist](https://github.com/PyCon/2015/wiki/PyCon-2015-Checklist)
 
 Tentative Dates
