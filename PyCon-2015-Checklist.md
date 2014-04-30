@@ -347,7 +347,7 @@
 - [ ] Order PyCon stickers
 - [ ] Design PyCon swag bag
 - [ ] Order PyCon swag bag
-- [ ]
+- [ ] Brainstorm a fun PyCon souvenir (travel mug, etc)
 - [ ]
 - [ ]
 
