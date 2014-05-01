@@ -5,6 +5,7 @@
 - [x] [April 28, 2014] Solicit post-mortem feedback from staff
 - [x] [May 1, 2014] Enter PyCon 2014 expenses
 - [x] [May 1, 2014] Backup PyCon 2014 Wufoo data
+- [x] [May 1, 2014] Add the PyVideo & Slidedeck links to the PyCon 2014 schedule pages
 - [ ] Fill existing PyCon staff roles (use wiki, since site isn't launched yet)
 - [ ] Identify and fill new staff roles
 - [ ] Review the past PyCon survey results
