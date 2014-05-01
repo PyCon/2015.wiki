@@ -120,7 +120,7 @@
 
 ### Keynote Selection
 
-- [ ] Ask the community for input
+- [x] [May 1 2014] [Ask the community for input](https://pycon.wufoo.eu/forms/pycon-2015-keynote-suggestions/)
 - [ ] Have a committee determine the keynotes 
 - [ ] Reach out to the keynotes
 - [ ] Collect the keynote bios and headshots
