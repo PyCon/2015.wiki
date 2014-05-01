@@ -134,15 +134,15 @@
 ### Financial Aid
 
 - [ ] Reset the pycon-aid@python.org mailing list
-- [ ] Determine the financial aid ticket price
-- [ ] Determine the financial aid tiers
+- [x] Determine the financial aid ticket price
+- [x] Determine the financial aid tiers
 - [ ] Determine the financial aid selection criteria 
 - [ ] Update the financial workflow in the app
 - [ ] Update the financial aid page on the site
 - [ ] Review the financial aid applications
 - [ ] Generate financial aid promo codes for registration
-- [ ] Make sure financial aid recipients can register for one tutorial at a reduced rate
-- [ ] Make sure financial aid recipients know about the free sponsor workshops
+- [x] Make sure financial aid recipients can register for one tutorial at a reduced rate
+- [x] Make sure financial aid recipients know about the free sponsor workshops
 - [ ] Draft & send the accept/decline emails
 - [ ] Save those emails in this repo for future reference
 - [ ] Be prepared to answer a lot of email from financial aid recipients with questions
