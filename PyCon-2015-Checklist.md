@@ -275,6 +275,8 @@
 - [ ] Save that email in this repo for future reference
 - [ ] Consent forms need to be printed
 - [ ] Save that consent form in this repo for future reference
+- [ ] Contact all students after the event
+- [ ] Save that consent form in this repo for future reference
 
 ### Education Summit
 
