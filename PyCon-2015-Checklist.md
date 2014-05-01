@@ -1,6 +1,7 @@
 ### PyCon Reset
 
 - [x] [April 27, 2014] Create a new PyCon repo (wiki, etc)
+- [x] [April 28, 2014] Thank you blog post
 - [x] [April 28, 2014] Solicit post-mortem feedback from staff
 - [x] [May 1, 2014] Enter PyCon 2014 expenses
 - [x] [May 1, 2014] Backup PyCon 2014 Wufoo data
