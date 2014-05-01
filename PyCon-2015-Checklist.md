@@ -410,7 +410,7 @@
 
 ### Code of Conduct
 
-- [ ] TODO
+- [ ] Add photography policy to site
 - [ ]
 - [ ]
 - [ ]
