@@ -5,7 +5,7 @@
 - [ ] Identify and fill new staff roles
 - [ ] Review the past PyCon survey results
 - [ ] Determine [tentative dates](https://github.com/PyCon/2015/wiki#tentative-dates) (attendee focused)
-- [ ] Determine [tentative milestones](https://github.com/PyCon/2015/wiki/PyCon-2015-Minestones) (staff focused)
+- [ ] Determine [tentative milestones](https://github.com/PyCon/2015/wiki/PyCon-2015-Milestones) (staff focused)
 
 ### PyCon Staff
 
