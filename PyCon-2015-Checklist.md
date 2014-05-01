@@ -139,18 +139,20 @@
 - [ ] Determine the financial aid selection criteria 
 - [ ] Update the financial workflow in the app
 - [ ] Update the financial aid page on the site
+- [ ] Use consistent naming on the website: financial *aid*, not assistance
 - [ ] Review the financial aid applications
 - [ ] Generate financial aid promo codes for registration
 - [x] Make sure financial aid recipients can register for one tutorial at a reduced rate
 - [x] Make sure financial aid recipients know about the free sponsor workshops
 - [ ] Draft & send the accept/decline emails
-- [ ] Save those emails in this repo for future reference
+- [ ] Save those emails in this repository for future reference
 - [ ] Be prepared to answer a lot of email from financial aid recipients with questions
 - [ ] Update the room sharing site, since we will not be pairing people going forward
 - [ ] Let financial aid recipient know to get their invitation letters and visas ASAP
-- [ ] Determine how grants will be distributed (cash, paypal, cheque)
+- [x] Determine how grants will be distributed (cash, paypal, cheque)
 - [ ] Figure out how we can make grant distribution less hard
 - [ ] Get money from the bank (on-site)
+- [ ] Determine precise dates, locations for on-site grant distribution
 - [ ] On-site grant administration
 - [ ] Put money back in the bank (on-site)
 
@@ -161,7 +163,7 @@
 - [ ] Determine which events will use something else like Eventbrite
 - [ ] Determine this year's conference prices
 - [ ] Update the registration pages with prices etc
-- [ ] Make sure the registration system supports unicode characters
+- [ ] Make sure the registration system supports Unicode characters
 - [ ] Make the registration page "looks" better
 - [ ] Add a registration FAQ to the registration menu
 - [ ] Help answer misc emails to the registration mailing list
