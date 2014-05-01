@@ -1,7 +1,7 @@
 ### PyCon Reset
 
 - [x] [April 27, 2014] Create a new PyCon repo (wiki, etc)
-- [X] [May 1, 2014] Backup PyCon 2014 Wufoo data
+- [x] [May 1, 2014] Backup PyCon 2014 Wufoo data
 - [ ] Fill existing PyCon staff roles (use wiki, since site isn't launched yet)
 - [ ] Identify and fill new staff roles
 - [ ] Review the past PyCon survey results
