@@ -101,7 +101,7 @@
 ### Website
 
 - [ ] Make past PyCon site static
-- [ ] Branding & design pass
+- [ ] [May 2014] [Branding & design pass](https://github.com/PyCon/2015/wiki/PyCon-2015-Branding)
 - [ ] Stand up new PyCon site
 - [ ] Compile a wish-list of website improvements
 - [ ] Determine who will be making these improvements
