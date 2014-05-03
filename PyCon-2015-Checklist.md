@@ -580,6 +580,7 @@
 - [ ] Sign for Poster Session
 - [ ] Print open space sign-up board on foam core
 - [ ] Print sprint room sign-up board on foam core
+- [ ] T-shirt signs (when unclaimed t-shirts will go on sale, etc)
 
 ### T-shirts
 
