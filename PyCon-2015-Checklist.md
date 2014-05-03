@@ -362,6 +362,11 @@
 - [ ] Design PyCon swag bag
 - [ ] Order PyCon swag bag
 - [ ] Brainstorm a fun PyCon souvenir (travel mug, etc)
+- [ ] Water table during swag bag stuffing
+- [ ] Music during swag bag stuffing
+- [ ] Better box cutters for opening swag boxes
+- [ ] Add volunteer slot to swag bag stuffing setup
+- [ ] Lego!
 
 ### Expo Hall
 
