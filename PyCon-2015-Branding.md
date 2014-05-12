@@ -13,8 +13,8 @@ Logo
 
 Styletile
 ---------
-May 19 - Round One styletile
-May 20 - Client feedback (Phone call; change to evening at 8:30pm ET)
-May 23 - Round Two styletile
-May 24 - Client feedback
-May 27 - Final styletile artwork (PSD + PDF format)
+- May 19 - Round One styletile
+- May 20 - Client feedback (Phone call; change to evening at 8:30pm ET)
+- May 23 - Round Two styletile
+- May 24 - Client feedback
+- May 27 - Final styletile artwork (PSD + PDF format)
