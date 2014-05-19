@@ -105,7 +105,7 @@
 
 ### Website
 
-- [ ] [May 19, 2014] [Make past PyCon site static](https://github.com/PyCon/2014/blob/master/assets/pycon_2014_static.tar.gz)
+- [X] [May 19, 2014] [Make past PyCon site static](https://github.com/PyCon/2014/blob/master/assets/pycon_2014_static.tar.gz)
 - [ ] [May 2014] [Branding & design pass](https://github.com/PyCon/2015/wiki/PyCon-2015-Branding)
 - [ ] Stand up new PyCon site
 - [ ] Compile a wish-list of website improvements
