@@ -20,7 +20,7 @@
 - Startup Row Coordinators:
 - Open Spaces Coordinators:
 - Sprint Coordinators:
-- Volunteer Coordinators: 
+- Volunteer Coordinators: **Yarko Tymciurak**
 - Mobile Guide Coordinator:
 - International Travel Coordinator:
 - Python Language Summit Coordinators:
