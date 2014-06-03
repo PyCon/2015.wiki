@@ -8,13 +8,13 @@
 - Tech Lead:
 - Diversity Outreach Chair:
 - Program Committee Chair: **Luke Sneeringer**
-- Program Committee Co-Chair:
+- Program Committee Co-Chair: **Alex Gaynor**
 - Tutorials Chair:
 - Tutorials Co-Chair:
 - Posters Chair:
 - Posters Co-Chair:
-- Lightning Talk Chair:
-- Lightning Talk Co-Chair:
+- Lightning Talk Chair: **Lynn Root**
+- Lightning Talk Co-Chair: **Hy Carrel**
 - Financial Aid Chairs:
 - Session Staff Chairs: **David Wolever**
 - Startup Row Coordinators:
