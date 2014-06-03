@@ -6,7 +6,7 @@
 - Publicity Coordinator: **Brian Curtin**
 - Event Coordinator: **Ewa Jodlowska**
 - Tech Lead:
-- Diversity Outreach Chair:
+- Diversity Outreach Chair: **Jessica McKellar**
 - Program Committee Chair: **Luke Sneeringer**
 - Program Committee Co-Chair: **Alex Gaynor**
 - Tutorials Chair:
