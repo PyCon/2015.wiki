@@ -17,8 +17,8 @@
 - Lightning Talk Co-Chair: **Hy Carrel**
 - Financial Aid Chairs:
 - Session Staff Chairs: **David Wolever**
-- Startup Row Coordinators:
-- Open Spaces Coordinators:
+- Startup Row Coordinators: **Yannick Gingras** & **Don Sheu**
+- Open Space Coordinators:
 - Sprint Coordinators:
 - Volunteer Coordinators: **Yarko Tymciurak**
 - Mobile Guide Coordinator:
