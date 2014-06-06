@@ -31,7 +31,7 @@
 - Charity Auction Coordinator:
 - Explore Montreal Coordinators: 
 - PyCon Dinners Coordinators:
-- Swag Head:
+- Swag Coordinator: **Paul Hildebrandt**
 - Memories Officer:
 - Registration Desk Head: 
 - PSF Treasurer: **Kurt B. Kaiser**
