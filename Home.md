@@ -26,7 +26,7 @@ Tentative Dates
 ===============
 
 - Call for launch day sponsors: June 1st, 2014
-- Site launch: July 1st, 2014
+- Site launch: July 25st, 2014
 - Call for proposals (talks, tutorials, posters): August 1st, 2014
 - Announce keynotes: September 1st, 2014
 - Registration opens: September 1st, 2014
