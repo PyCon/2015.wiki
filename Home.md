@@ -5,7 +5,7 @@ PyCon 2015 will be held in Montreal, Quebec, Canada from April 8th – 16th, 201
 
 - Tutorials: April 8th - 9th
 - Conference: April 10th - 12th
-- Poster Session: April 2th
+- Poster Session: April 12th
 - Sprints: April 13th - 16th
 
 PyCon is organized and run by volunteers from the Python community.
