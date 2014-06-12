@@ -178,12 +178,6 @@ Free booths for F/OSS projects: Free booth space for OSS projects will be provid
 ### Sprint Day Coffee Break sponsorship —  $6,000 per day
 * Provides coffee and tea for the attendees for up to 4-6 hours during the conference
 
-### Lanyard sponsorship — ($5K + cost of lanyards and badge holders) (Limit: 1)
-* Provides wide recognition during PyCon
-* Logo and text on lanyard
-* 2 free sponsor registrations
-* Can be added to other packages
-
 ### Summit/Sprint Sponsorship — $4K per day
 * Logo placement by Summit/Sprint rooms
 * Supports Python development or language summit
