@@ -193,7 +193,7 @@ Free booths for F/OSS projects: Free booth space for OSS projects will be provid
 ### Open Space room branding/signage — $1,000
 * Logo placement on Open Space signs/in Open Space area
 
-### Table in the Job Fair- $5,000
+### Table in the Job Fair — $5,000
 * 6 foot table with 2 chairs provided for your company on Sunday, April 12, 2015 from 10:00am to 1:00pm.
 
 **Media sponsorship:** Please contact us pycon-sponsors@python.org
