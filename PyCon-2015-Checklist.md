@@ -43,7 +43,8 @@
 - [ ] Ditch the press releases entirely?
 - [ ] Email all attendees 1 month before PyCon
 - [ ] Do two email blasts to user groups (call for proposals, registration)
-- [X] [June 2, 2015] Blog [call for launch day sponsors](http://pycon.blogspot.ca/2014/06/call-for-pycon-2015-launch-day-sponsors.html)
+- [X] [June 16, 2014] Update the @pycon twitter account bio with the new PyCon dates 
+- [X] [June 2, 2014] Blog [call for launch day sponsors](http://pycon.blogspot.ca/2014/06/call-for-pycon-2015-launch-day-sponsors.html)
 - [ ] Blog site launch
 - [ ] Blog call for proposals - talks
 - [ ] Blog call for proposals - tutorials
