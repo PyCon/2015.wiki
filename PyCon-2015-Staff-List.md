@@ -22,7 +22,7 @@
 - Sprint Coordinators:
 - Volunteer Coordinators: **Yarko Tymciurak**
 - Mobile Guide Coordinator:
-- International Travel Coordinator:
+- International Travel Coordinator: **Rami Chowdhury**
 - Python Language Summit Coordinators:
 - Education Summit Coordinators:
 - Young Coders Coordinators (English):
