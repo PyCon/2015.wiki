@@ -15,7 +15,7 @@
 - Posters Co-Chair:
 - Lightning Talk Chair: **Lynn Root**
 - Lightning Talk Co-Chair: **Hy Carrel**
-- Financial Aid Chairs:
+- Financial Aid Chairs: **Laurens Van Houtven**
 - Session Staff Chairs: **David Wolever**
 - Startup Row Coordinators: **Yannick Gingras** & **Don Sheu**
 - Open Space Coordinators:
