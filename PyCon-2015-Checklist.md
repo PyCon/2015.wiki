@@ -87,7 +87,8 @@
 
 ### Sponsors
 
-- [ ] Review & update sponsorship prospectus
+- [X] [June 15, 2014] Review & update sponsorship prospectus
+- [X] [June 17, 2014] Email past sponsors about being launch day sponsors
 - [ ] Create guidelines for sponsor swag
 - [ ] Call for launch day sponsors
 - [ ] Create ad guide for sponsors (sizes, formats, etc)
