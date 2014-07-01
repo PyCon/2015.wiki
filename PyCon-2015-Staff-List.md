@@ -9,8 +9,8 @@
 - Diversity Outreach Chair: **Jessica McKellar**
 - Program Committee Chair: **Luke Sneeringer**
 - Program Committee Co-Chair: **Alex Gaynor**
-- Tutorials Chair:
-- Tutorials Co-Chair:
+- Tutorials Chair: **Stuart Williams**
+- Tutorials Co-Chair: **Ruben D. Orduz**
 - Posters Chair:
 - Posters Co-Chair:
 - Lightning Talk Chair: **Lynn Root**
