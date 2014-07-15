@@ -112,7 +112,7 @@
 - [ ] Stand up new PyCon site
 - [ ] Compile a wish-list of website improvements
 - [ ] Determine who will be making these improvements
-- [ ] Replace all references to 2014 with 2015
+- [X] [July 14, 2014] Replace all references to 2014 with 2015
 - [ ] Review all content to make sure it's current (English)
 - [ ] Review all content to make sure it's current (French)
 
