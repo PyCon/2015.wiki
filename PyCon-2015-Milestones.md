@@ -1,6 +1,6 @@
 ### Week 1 (April 28, 2014 - May 4, 2014)
  - PyCon 2014 wrap up
- - PyCon 2105 staff list
+ - PyCon 2015 staff list
  - PyCon 2015 repo, wiki, kick-off
  - PyCon 2015 branding meetings
 
