@@ -45,7 +45,7 @@
 - [ ] Do two email blasts to user groups (call for proposals, registration)
 - [X] [June 16, 2014] Update the @pycon twitter account bio with the new PyCon dates 
 - [X] [June 2, 2014] Blog [call for launch day sponsors](http://pycon.blogspot.ca/2014/06/call-for-pycon-2015-launch-day-sponsors.html)
-- [ ] Blog site launch
+- [X] [July 31, 2014]Blog [site launch](http://pycon.blogspot.ca/2014/07/pycon-2015-has-launched.html)
 - [ ] Blog call for proposals - talks
 - [ ] Blog call for proposals - tutorials
 - [ ] Blog call for proposals - posters
