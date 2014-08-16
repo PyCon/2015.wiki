@@ -1,5 +1,5 @@
 - PyCon Chair: **Diana Clarke**
-- PyCon Co-Chair: **Mathieu Leduc-Hamel**
+- PyCon Co-Chair: **Mathieu Leduc-Hamel**, **Brandon Rhodes**
 - Next PyCon Chair:
 - Sponsorship Chair:
 - Sponsorship Co-Chair:
