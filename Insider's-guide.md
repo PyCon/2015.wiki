@@ -57,12 +57,12 @@ PyCon is at the Palais des Congrès (convention centre), which is downtown. Gett
 # Musées
 ## Histoire / History
 
-   + Centre d'histoire de Montréal: l'histoire de Montréal sous l'angle de la vie quotidienne de ses habitants. Visite intéressante garantie.  
-   + Éco-musée du tiers-monde: petit musée dans un ancien bain public. Photographies d'archives de la vie des gens du quartier ouvrier Centre-Sud.  
+   + _Centre d'histoire de Montréal_: l'histoire de Montréal sous l'angle de la vie quotidienne de ses habitants. Visite intéressante garantie.  
+   + _Éco-musée du tiers-monde_: petit musée dans un ancien bain public. Photographies d'archives de la vie des gens du quartier ouvrier Centre-Sud.  
 
 ## Coups de coeur
 
-   + Le Musée des beaux arts de Montréal. C'est toujours agréable d'y aller!  
+   + Le **Musée des beaux arts de Montréal**. C'est toujours agréable d'y aller!  
 
 # Restaurants
 # Événements concurrents / simultaneous events
