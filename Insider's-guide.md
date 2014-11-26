@@ -4,7 +4,7 @@ Contributions welcome! Write us at pycon-montreal@googlegroups.com
 
 # Getting downtown
 
-PyCon is at the Palais des Congrès (convention centre), which is downtown. Getting downtown is covered pretty well by the wikivoyage Montreal page, so I won't repeat it here. Short version: if you're on an expense account, a taxi is fine; if you're on a budget, look for the 747 bus. There is no easy train service to/from the airport.
+PyCon is at the Palais des Congrès (convention centre), which is downtown. Getting downtown is covered pretty well by the [wikivoyage Montreal page](http://en.wikivoyage.org/wiki/Montreal#Get_in), so I won't repeat it here. Short version: if you're on an expense account, a taxi is fine; if you're on a budget, look for the 747 bus. There is no easy train service to/from the airport.
 
 [restaurant info moved to live site --gward 2009/09/17]
 
