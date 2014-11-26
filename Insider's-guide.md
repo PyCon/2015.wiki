@@ -23,7 +23,7 @@ PyCon is at the Palais des Congrès (convention centre), which is downtown. Gett
 # Petites boutiques / Small shops
 ## Manga et jeux vidéos / Manga and video games
 
-   + **Otaku Manga Lounge**, 3623 rue Saint-Denis: venez dégustez du thé tout en lisant des mangas japonais /come drink some tea while reading mangas  
+   + **Otaku Manga Lounge**, 3623 rue Saint-Denis: venez dégustez du thé tout en lisant des mangas japonais / come drink some tea while reading mangas  
    + **Manga-Thé**, 2011 rue Saint-Denis: venez dégustez du thé tout en lisant des mangas japonais (chaque endroit a son ambiance unique et valent la peine d'êtres mentionnés)  
 
 # Sorties / Clubbing
