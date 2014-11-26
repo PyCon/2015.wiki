@@ -19,7 +19,7 @@
 - Session Staff Chairs: **David Wolever**
 - Startup Row Coordinators: **Yannick Gingras** & **Don Sheu**
 - Open Space Coordinators:
-- Sprint Coordinators:
+- Sprint Coordinators: **Kushal Das**
 - Volunteer Coordinators: **Yarko Tymciurak**
 - Mobile Guide Coordinator:
 - International Travel Coordinator: **Rami Chowdhury**
