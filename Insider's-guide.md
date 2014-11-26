@@ -46,8 +46,8 @@ PyCon is at the Palais des Congrès (convention centre), which is downtown. Gett
 
 # Tourisme alternatif
 
-   + L'autre Montréal: collectif d'animation urbaine. Ils proposent des visites guides de Montréal sur des sujets tels que "Les Autochtones et la ville", "Cultures et jardins : l’agriculture urbaine à Montréal", "La Main, frontière ou carrefour ?", où on peut apprendre des perspectives historiques sur la ville d'une façon pas mal plus intéressante et réfléchie que les circuits touristiques habituels. Je pourrai les contacter pour voir quand ils débutent leur saison 2014 (guillaumep). http://www.autremontreal.com/  
-   + Promenades de Janes Jacob: visites à pied des quartiers. En mai, probablement trop top pour PyCon. http://www.ecologieurbaine.net/promenades  
+   + **L'autre Montréal**: collectif d'animation urbaine. Ils proposent des visites guides de Montréal sur des sujets tels que "Les Autochtones et la ville", "Cultures et jardins : l’agriculture urbaine à Montréal", "La Main, frontière ou carrefour ?", où on peut apprendre des perspectives historiques sur la ville d'une façon pas mal plus intéressante et réfléchie que les circuits touristiques habituels. Je pourrai les contacter pour voir quand ils débutent leur saison 2014 (guillaumep). http://www.autremontreal.com/  
+   + _Promenades de Janes Jacob_: visites à pied des quartiers. En mai, probablement trop top pour PyCon. http://www.ecologieurbaine.net/promenades  
 
 # Montréal multi-culturel:
 
