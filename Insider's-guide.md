@@ -42,7 +42,7 @@ PyCon is at the Palais des Congrès (convention centre), which is downtown. Gett
 
    + Le **Bénélux**  
    + **L’amère à boire**  
-   + [Vice et Versa](http://www.vicesetversa.com/) 6631 Boul.St-Laurent ([sessions](https://www.facebook.com/pages/Les-sessions-de-musique-traditionnelle-du-Vices-et-Versa/150516238302695) de la musique québecoise tout les mardi a 21:00)  
+   + **[Vice et Versa](http://www.vicesetversa.com/)** 6631 Boul.St-Laurent ([sessions](https://www.facebook.com/pages/Les-sessions-de-musique-traditionnelle-du-Vices-et-Versa/150516238302695) de la musique québecoise tout les mardi a 21:00)  
 
 # Tourisme alternatif
 
