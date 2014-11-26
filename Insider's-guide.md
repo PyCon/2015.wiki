@@ -79,12 +79,12 @@ Si vous êtes en groupe, n'hésitez pas à prendre un taxi, ça ne reviendra pas
 # Adresses utiles / Useful addresses  
 ## Consulats
 
-   + Consulat général des États-Unis: 315 Place d'Youville (10 minutes à pied du Palais des congrès)  
+   + **Consulat général des États-Unis**: 315 Place d'Youville (10 minutes à pied du Palais des congrès)  
 
 ## Photographie / Photography
 Si vous avez amené votre appareil photo et que vous avez besoin d'un accessoire de remplacement ou autres, nous suggérons de vous rendre au magasin suivant:
 
-   + Photo Service, 222 rue Notre-Dame Ouest. http://photoservice.ca/  
+   + **Photo Service**, 222 rue Notre-Dame Ouest. http://photoservice.ca/  
 
 # Cultural insights
 
