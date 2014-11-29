@@ -93,6 +93,7 @@ We are proposing you a few French words to learn and use during your stay in Mon
    + Hello: bonjour  
    + Please: s'il-vous-plait (sil-vu-play)  
    + Thanks: merci (mercee)  
-   + Goodbye: au revoir (o ravoar)  
+   + Goodbye: au revoir (o ravoar)
+   + Good idea: bonne idée (bunny day)
 
 If you do not know how to pronounce the words, we put the best sounding equivalent in parenthesis. In case of doubt, just ask a native to teach you -- that could actually be a good way to break the ice and start an interesting conversation!
