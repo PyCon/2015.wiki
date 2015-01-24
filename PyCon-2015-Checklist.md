@@ -23,19 +23,19 @@
 ### Budget
 
 - [ ] Brainstorm fun ideas
-- [ ] Determine budget for design
-- [ ] Determine budget for website
-- [ ] Determine budget for childcare
-- [ ] Determine budget for 5k fun run
-- [ ] Determine budget for charity auction
-- [ ] Determine budget for financial aid
-- [ ] Determine budget for explore montreal
-- [ ] Determine budget for the pycon dinners
-- [ ] Determine budget for open spaces
-- [ ] Determine budget for swag
-- [ ] Determine budget for t-shirts
-- [ ] Determine budget for the opening reception
-- [ ] Review budget with the PSF board
+- [x] Determine budget for design
+- [x] Determine budget for website
+- [x] Determine budget for childcare
+- [x] Determine budget for 5k fun run
+- [x] Determine budget for charity auction
+- [x] Determine budget for financial aid
+- [x] Determine budget for explore montreal
+- [x] Determine budget for the pycon dinners
+- [x] Determine budget for open spaces
+- [x] Determine budget for swag
+- [x] Determine budget for t-shirts
+- [x] Determine budget for the opening reception
+- [x] Review budget with the PSF board
 - [ ] Enter all PyCon expenses
 
 ### Communications
@@ -43,17 +43,17 @@
 - [ ] Ditch the press releases entirely?
 - [ ] Email all attendees 1 month before PyCon
 - [ ] Do two email blasts to user groups (call for proposals, registration)
-- [X] [June 16, 2014] Update the @pycon twitter account bio with the new PyCon dates 
-- [X] [June 2, 2014] Blog [call for launch day sponsors](http://pycon.blogspot.ca/2014/06/call-for-pycon-2015-launch-day-sponsors.html)
-- [X] [July 31, 2014]Blog [site launch](http://pycon.blogspot.ca/2014/07/pycon-2015-has-launched.html)
-- [ ] Blog call for proposals - talks
-- [ ] Blog call for proposals - tutorials
-- [ ] Blog call for proposals - posters
+- [x] [June 16, 2014] Update the @pycon twitter account bio with the new PyCon dates 
+- [x] [June 2, 2014] Blog [call for launch day sponsors](http://pycon.blogspot.ca/2014/06/call-for-pycon-2015-launch-day-sponsors.html)
+- [x] [July 31, 2014] Blog [site launch](http://pycon.blogspot.ca/2014/07/pycon-2015-has-launched.html)
+- [x] [August 4, 2014] Blog [call for proposals - talks](http://pycon.blogspot.ca/2014/08/pycon-2015-call-for-proposals-is-open.html)
+- [x] [August 4, 2014] Blog [call for proposals - posters](http://pycon.blogspot.ca/2014/08/pycon-2015-call-for-proposals-is-open.html)
+- [x] [August 4, 2014] Blog [call for proposals - tutorials](http://pycon.blogspot.ca/2014/08/pycon-2015-call-for-proposals-is-open.html)
 - [ ] Blog call for proposal reviewers
-- [ ] Blog financial aid application opens
-- [ ] Blog call for proposals reminders
-- [ ] Blog registration opens
-- [ ] Blog childcare
+- [x] [September 12, 2014] Blog [financial aid](http://pycon.blogspot.ca/2014/09/last-chance-to-submit-talk-or-tutorial.html)
+- [x] [September 12, 2014] Blog call for [proposals reminders](http://pycon.blogspot.ca/2014/09/last-chance-to-submit-talk-or-tutorial.html)
+- [x] [September 2, 2014] Blog [registration opens](http://pycon.blogspot.ca/2014/09/pycon-2015-registration-is-open.html)
+- [x] [September 12, 2014] Blog [childcare](http://pycon.blogspot.ca/2014/09/last-chance-to-submit-talk-or-tutorial.html)
 - [ ] Blog keynote selection
 - [ ] Blog accepted talks, tutorials, and posters
 - [ ] Blog call for proposals - startup row
