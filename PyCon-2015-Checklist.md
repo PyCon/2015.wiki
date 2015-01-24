@@ -49,17 +49,19 @@
 - [x] [August 4, 2014] Blog [call for proposals - talks](http://pycon.blogspot.ca/2014/08/pycon-2015-call-for-proposals-is-open.html)
 - [x] [August 4, 2014] Blog [call for proposals - posters](http://pycon.blogspot.ca/2014/08/pycon-2015-call-for-proposals-is-open.html)
 - [x] [August 4, 2014] Blog [call for proposals - tutorials](http://pycon.blogspot.ca/2014/08/pycon-2015-call-for-proposals-is-open.html)
-- [ ] Blog call for proposal reviewers
+- [x] [September 24, 2014] Blog call for [proposal reviewers](http://pycon.blogspot.ca/2014/09/update-on-talks-tutorials-program.html)
 - [x] [September 12, 2014] Blog [financial aid](http://pycon.blogspot.ca/2014/09/last-chance-to-submit-talk-or-tutorial.html)
 - [x] [September 12, 2014] Blog call for [proposals reminders](http://pycon.blogspot.ca/2014/09/last-chance-to-submit-talk-or-tutorial.html)
 - [x] [September 2, 2014] Blog [registration opens](http://pycon.blogspot.ca/2014/09/pycon-2015-registration-is-open.html)
 - [x] [September 12, 2014] Blog [childcare](http://pycon.blogspot.ca/2014/09/last-chance-to-submit-talk-or-tutorial.html)
+- [x] [October 16, 2014] Blog [early bird ticket warning](http://pycon.blogspot.ca/2014/10/posters-due-november-1-early-bird.html)
 - [ ] Blog keynote selection
-- [ ] Blog accepted talks, tutorials, and posters
+- [x] [December 16, 2014] Blog [accepted talks, tutorials](http://pycon.blogspot.ca/2014/12/pycon-2015-tutorial-schedule-announced.html), and posters
 - [ ] Blog call for proposals - startup row
-- [ ] Blog financial aid reminder
-- [ ] Blog tutorial schedule and registration
-- [ ] Blog talk schedule 
+- [x] [December 30, 2014] Blog [financial aid reminder](http://pycon.blogspot.ca/2014/12/financial-aid-applications-due-january-1.html)
+- [x] [December 16, 2014] Blog [tutorial schedule and registration](http://pycon.blogspot.ca/2014/12/pycon-2015-tutorial-schedule-announced.html)
+- [x] [January 8, 2015] Blog [talk schedule](http://pycon.blogspot.ca/2015/01/pycon-2015-schedule-announced.html)
+- [x] [January 8, 2015] Blog [accepted posters](http://pycon.blogspot.ca/2015/01/pycon-2015-schedule-announced.html)
 - [ ] Blog explore montreal registration
 - [ ] Blog 5k fun run registration
 - [ ] Blog pycon dinner registration
@@ -68,7 +70,8 @@
 - [ ] Blog passover apology
 - [ ] Blog sold out warning
 - [ ] Blog sold out
-- [ ] Blog education summit
+- [x] [December 13, 2014] Blog [education summit](http://pycon.blogspot.ca/2014/12/pycon-2015-education-summit-call-for.html)
+- [x] [December 2, 2014] Blog [sprints](http://pycon.blogspot.ca/2014/12/whats-so-special-about-sprints.html)
 - [ ] Blog about sponsor workshops
 - [ ] Blog after parties
 - [ ] Blog passports required
