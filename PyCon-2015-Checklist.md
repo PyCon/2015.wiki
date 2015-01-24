@@ -236,7 +236,7 @@
 
 ### Sponsor Workshops
 
-- [ ] Only one day this year (the Thursday)
+- [ ] Only one day this year? (the Thursday)
 - [ ] Enable workshop proposals on the site 
 - [ ] Have each sponsor enter a bio and workshop proposal
 - [ ] Accept the workshop proposals
@@ -271,8 +271,8 @@
 
 ### Young Coders
 
-- [ ] Determine who will teach the Friday class
 - [ ] Determine who will teach the Saturday class
+- [ ] Determine who will teach the Sunday class
 - [ ] Update the Young Coders page on the site
 - [ ] Create registration for Young Coders - students
 - [ ] Create registration for Young Coders - TAs
